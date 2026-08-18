@@ -25,13 +25,31 @@
   a:hover { color:var(--blue-300); }
   @keyframes ebbGlow { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:.85; transform:scale(1.04); } }
   @keyframes ebbRise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+  @keyframes ebbLineFlow { 0% { background-position:0% 0; } 100% { background-position:200% 0; } }
+  @keyframes ebbStepPulse { 0%,100% { box-shadow:0 0 0 3px var(--brand), 0 0 16px 4px rgba(11,92,248,.55); } 50% { box-shadow:0 0 0 3px var(--brand), 0 0 26px 8px rgba(11,92,248,.75); } }
+  @keyframes ebbStepInA { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes ebbStepInB { from { opacity:0; transform:translateY(-12px); } to { opacity:1; transform:translateY(0); } }
+
+  .ebb-nav a:hover { color: var(--brand) !important; }
+
+  .ebb-step:not(.is-active):hover .ebb-step-dot { border-color:var(--brand); background:rgba(11,92,248,.14); box-shadow:0 8px 22px rgba(11,92,248,.24); transform:scale(1.08); }
+  .ebb-step:not(.is-active):hover .ebb-step-title,
+  .ebb-step:not(.is-active):hover .ebb-step-num { color:var(--brand); }
+
+  .ebb-why-card { transition:transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out), border-color 240ms var(--ease-out); }
+  .ebb-why-card:hover { transform:translateY(-4px); box-shadow:0 16px 36px rgba(11,92,248,.16); border-color:rgba(11,92,248,.35); }
+  .ebb-why-card:hover .ebb-why-icon { background:rgba(11,92,248,.18); color:var(--brand); }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+  }
 </style>
 </helmet>
 
 <div style="background:#05080F; font-family:var(--font-body); color:var(--text-primary); overflow-x:hidden">
 
   <div style="position:sticky; top:0; zIndex:80">
-    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
+    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" class="ebb-nav" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
   </div>
 
   <!-- ================= HERO ================= -->
@@ -126,7 +144,7 @@
   </section>
 
   <!-- ================= PLATFORM STRIP (white band) ================= -->
-  <div style="position:relative; background:linear-gradient(180deg,#05080F 0%,#05080F 50%,#FFFFFF 50%,#FFFFFF 100%); padding:0 32px">
+  <div id="platforms" style="position:relative; background:linear-gradient(180deg,#05080F 0%,#05080F 50%,#FFFFFF 50%,#FFFFFF 100%); padding:0 32px">
     <div style="max-width:1200px; margin:0 auto">
       <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.PlatformStrip" theme="light" logo-base="assets/platforms" hint-size="100%,150px"></x-import>
     </div>
@@ -134,7 +152,7 @@
 
   <!-- ================= SERVICES (light) ================= -->
   <section id="services" data-screen-label="Services" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:88px 32px 96px">
-    <div style="max-width:1200px; margin:0 auto">
+    <div style="{{ servicesWrapStyle }}">
       <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Our Services</x-import>
       <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(30px,3.5vw,46px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 8px">End-to-End eCommerce Solutions</h2>
       <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 auto 34px; max-width:600px">Pick a marketplace and see exactly what we run for you.</p>
@@ -166,10 +184,10 @@
 
   <!-- ================= NEW YORK (dark) ================= -->
   <sc-if value="{{ showNewYork }}" hint-placeholder-val="{{ true }}">
-    <section data-screen-label="New York" style="position:relative; background:#05080F; padding:96px 32px; overflow:hidden">
+    <section id="new-york" data-screen-label="New York" style="position:relative; background:#05080F; padding:96px 32px; overflow:hidden">
       <div style="position:absolute; inset:0; background-image:url('assets/city/nyc-times.jpg'); background-size:cover; background-position:center; opacity:.28"></div>
       <div style="position:absolute; inset:0; background:linear-gradient(90deg,#05080F 18%,rgba(5,8,15,.72) 55%,rgba(5,8,15,.55) 100%)"></div>
-      <div style="position:relative; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center">
+      <div style="{{ newYorkWrapStyle }}">
         <div>
           <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="left" hint-size="100%,16px">US Based · New York</x-import>
           <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(30px,3.6vw,48px); line-height:1.1; letter-spacing:-.03em; margin:14px 0 20px">A US Company You<br>Can Meet in Person.</h2>
@@ -201,14 +219,14 @@
   </sc-if>
 
   <!-- ================= WHY CHOOSE (light) ================= -->
-  <section style="background:#F4F7FE; padding:90px 32px">
-    <div style="max-width:1200px; margin:0 auto">
+  <section id="why-choose" style="background:#F4F7FE; padding:90px 32px">
+    <div style="{{ whyWrapStyle }}">
       <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Why Choose EcomBigBull</x-import>
       <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 40px">An Operator, Not a Vendor</h2>
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px">
         <sc-for list="{{ whyItems }}" as="w" hint-placeholder-count="5">
-          <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:14px; padding:24px; box-shadow:0 2px 14px rgba(11,34,80,.05)">
-            <div style="width:40px; height:40px; border-radius:999px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:14px">
+          <div class="ebb-why-card" style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:14px; padding:24px; box-shadow:0 2px 14px rgba(11,34,80,.05)">
+            <div class="ebb-why-icon" style="width:40px; height:40px; border-radius:999px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:14px; transition:background 240ms var(--ease-out), color 240ms var(--ease-out)">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px">
                 <sc-for list="{{ w.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
               </svg>
@@ -223,7 +241,7 @@
 
   <!-- ================= RESULTS (dark) ================= -->
   <section id="results" data-screen-label="Results" style="background:var(--navy-950); padding:92px 32px; border-top:1px solid var(--border)">
-    <div style="max-width:1200px; margin:0 auto">
+    <div style="{{ resultsWrapStyle }}">
       <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Proven Results</x-import>
       <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; text-align:center; margin:14px 0 40px">Our Success Speaks</h2>
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px">
@@ -243,29 +261,31 @@
   </section>
 
   <!-- ================= PROCESS (light, interactive) ================= -->
-  <section style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:90px 32px">
-    <div style="max-width:1080px; margin:0 auto">
+  <section id="how-we-work" style="position:relative; overflow:hidden; background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:90px 32px">
+    <div style="position:absolute; left:50%; top:-8%; width:640px; height:640px; transform:translateX(-50%); border-radius:999px; background:radial-gradient(circle, rgba(11,92,248,.10) 0%, rgba(11,92,248,0) 70%); animation:ebbGlow 8s ease-in-out infinite; pointer-events:none"></div>
+    <div style="{{ processWrapStyle }}">
       <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Our Process</x-import>
       <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 8px">How We Work</h2>
       <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 0 44px">Click any step to see what happens inside it.</p>
 
       <div style="position:relative; display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin-bottom:34px">
-        <div style="position:absolute; left:6%; right:6%; top:28px; height:2px; background:rgba(11,92,248,.16)"></div>
-        <div style="position:absolute; left:6%; top:28px; height:2px; width:{{ processProgress }}; background:var(--brand); transition:width 320ms var(--ease-out)"></div>
+        <div style="position:absolute; left:6%; right:6%; top:28px; height:2px; border-radius:2px; background:rgba(11,92,248,.14)"></div>
+        <div style="position:absolute; left:6%; top:28px; height:3px; border-radius:2px; width:{{ processProgress }}; background:linear-gradient(90deg,#3B82F6,#60A5FA,var(--brand),#3B82F6); background-size:300% 100%; box-shadow:0 0 10px rgba(11,92,248,.45); transition:width 420ms var(--ease-out); animation:ebbLineFlow 3.5s linear infinite"></div>
+        <div style="position:absolute; top:28px; left:calc(6% + {{ processProgress }}); width:12px; height:12px; margin-left:-6px; margin-top:-6px; border-radius:999px; background:#FFFFFF; transition:left 420ms var(--ease-out); animation:ebbStepPulse 2s ease-out infinite"></div>
         <sc-for list="{{ steps }}" as="p" hint-placeholder-count="6">
-          <div onClick="{{ p.select }}" style="position:relative; display:flex; flex-direction:column; align-items:center; gap:10px; cursor:pointer">
-            <div style="width:56px; height:56px; border-radius:999px; display:flex; align-items:center; justify-content:center; background:{{ p.dotBg }}; border:2px solid {{ p.dotBorder }}; color:{{ p.dotColor }}; box-shadow:{{ p.dotShadow }}; transition:all 220ms var(--ease-out)">
+          <div onClick="{{ p.select }}" class="{{ p.wrapClass }}" style="position:relative; display:flex; flex-direction:column; align-items:center; gap:10px; cursor:pointer; opacity:{{ p.revealOpacity }}; transform:{{ p.revealTransform }}; transition:opacity 560ms var(--ease-out) {{ p.revealDelay }}, transform 560ms var(--ease-out) {{ p.revealDelay }}">
+            <div class="ebb-step-dot" style="width:56px; height:56px; border-radius:999px; display:flex; align-items:center; justify-content:center; background:{{ p.dotBg }}; border:2px solid {{ p.dotBorder }}; color:{{ p.dotColor }}; box-shadow:{{ p.dotShadow }}; transition:all 220ms var(--ease-out)">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px">
                 <sc-for list="{{ p.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
               </svg>
             </div>
-            <div style="font-size:11px; font-weight:800; letter-spacing:.14em; color:{{ p.numColor }}">{{ p.num }}</div>
-            <div style="font-size:13.5px; font-weight:700; text-align:center; line-height:1.3; color:{{ p.titleColor }}">{{ p.title }}</div>
+            <div class="ebb-step-num" style="font-size:11px; font-weight:800; letter-spacing:.14em; color:{{ p.numColor }}; transition:color 220ms var(--ease-out)">{{ p.num }}</div>
+            <div class="ebb-step-title" style="font-size:13.5px; font-weight:700; text-align:center; line-height:1.3; color:{{ p.titleColor }}; transition:color 220ms var(--ease-out)">{{ p.title }}</div>
           </div>
         </sc-for>
       </div>
 
-      <div style="background:#FFFFFF; border:1px solid rgba(11,92,248,.18); border-radius:24px; padding:34px 38px; box-shadow:0 18px 50px rgba(11,34,80,.08); display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:start">
+      <div style="background:#FFFFFF; border-radius:24px; padding:34px 38px; box-shadow:0 16px 44px rgba(11,34,80,.12); display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:start; animation:{{ activeStepAnim }}">
         <div style="font-family:var(--font-display); font-weight:800; font-size:64px; line-height:1; color:rgba(11,92,248,.18)">{{ activeStepNum }}</div>
         <div>
           <div style="font-family:var(--font-display); font-weight:800; font-size:24px; color:var(--text-on-light); margin-bottom:10px">{{ activeStepTitle }}</div>
@@ -281,8 +301,8 @@
   </section>
 
   <!-- ================= TESTIMONIALS (light) ================= -->
-  <section style="background:#F4F7FE; padding:90px 32px">
-    <div style="max-width:960px; margin:0 auto; text-align:center">
+  <section id="testimonials" style="background:#F4F7FE; padding:90px 32px">
+    <div style="{{ testimonialsWrapStyle }}">
       <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Client Testimonials</x-import>
       <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); margin:14px 0 38px">What Our Clients Say</h2>
 
@@ -478,15 +498,44 @@ class Component extends DCLogic {
     this.chipEls = [];
     this.angle = 0;
     this.counted = false;
-    this.state = { scrolled: false, tab: "All", hovered: -1, step: 0, testi: 0, chip: 0, paused: false, modal: false, submitted: false, progress: 0 };
+    this.prefersReducedMotion = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    this.state = { scrolled: false, tab: "All", hovered: -1, step: 0, testi: 0, chip: 0, paused: false, modal: false, submitted: false, progress: 0, navActive: 0, revealed: new Set() };
   }
 
   componentDidMount() {
     this._onScroll = () => {
       const y = window.scrollY || document.documentElement.scrollTop || 0;
       if ((y > 12) !== this.state.scrolled) this.setState({ scrolled: y > 12 });
+      const resultsEl = document.getElementById("results");
+      const platformsEl = document.getElementById("platforms");
+      let nav = 0;
+      if (resultsEl && resultsEl.getBoundingClientRect().top <= 140) nav = 2;
+      else if (platformsEl && platformsEl.getBoundingClientRect().top <= 140) nav = 1;
+      if (nav !== this.state.navActive) this.setState({ navActive: nav });
     };
     window.addEventListener("scroll", this._onScroll, { passive: true });
+
+    const revealIds = ["services", "new-york", "why-choose", "results", "how-we-work", "testimonials"];
+    if (this.prefersReducedMotion || !("IntersectionObserver" in window)) {
+      this.setState({ revealed: new Set(revealIds) });
+    } else {
+      this.io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            this.setState((s) => {
+              const next = new Set(s.revealed);
+              next.add(entry.target.id);
+              return { revealed: next };
+            });
+            this.io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+      revealIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) this.io.observe(el);
+      });
+    }
 
     let last = performance.now();
     const tick = (t) => {
@@ -520,6 +569,7 @@ class Component extends DCLogic {
     cancelAnimationFrame(this.raf);
     clearInterval(this.timer);
     clearInterval(this.watch);
+    if (this.io) this.io.disconnect();
   }
 
   runCounters() {
@@ -536,7 +586,7 @@ class Component extends DCLogic {
 
   scrollToId(id) {
     const el = document.getElementById(id);
-    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: "smooth" });
+    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: this.prefersReducedMotion ? "auto" : "smooth" });
   }
 
   renderVals() {
@@ -553,15 +603,29 @@ class Component extends DCLogic {
 
     const active = STEPS[st.step];
     const t = TESTIMONIALS[st.testi];
+    const revealed = st.revealed;
+    const revealStyle = (id, hiddenTransform) => ({
+      opacity: revealed.has(id) ? 1 : 0,
+      transform: revealed.has(id) ? "translateY(0)" : (hiddenTransform || "translateY(28px)"),
+      transition: "opacity 760ms cubic-bezier(.16,1,.3,1), transform 760ms cubic-bezier(.16,1,.3,1)"
+    });
 
     return {
-      navLinks: ["Home", "Services"],
-      activeNav: 0,
+      navLinks: ["Home", "Platforms", "Results", "Services"],
+      activeNav: st.navActive,
       scrolled: st.scrolled,
       onNav: (i, l) => {
         if (l === "Services") window.location.href = "services.html";
-        else window.scrollTo({ top: 0, behavior: "smooth" });
+        else if (l === "Platforms") this.scrollToId("platforms");
+        else if (l === "Results") this.scrollToId("results");
+        else window.scrollTo({ top: 0, behavior: this.prefersReducedMotion ? "auto" : "smooth" });
       },
+      servicesWrapStyle: { maxWidth: 1200, margin: "0 auto", ...revealStyle("services") },
+      newYorkWrapStyle: { position: "relative", maxWidth: 1200, margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 56, alignItems: "center", ...revealStyle("new-york") },
+      whyWrapStyle: { maxWidth: 1200, margin: "0 auto", ...revealStyle("why-choose") },
+      resultsWrapStyle: { maxWidth: 1200, margin: "0 auto", ...revealStyle("results") },
+      processWrapStyle: { position: "relative", maxWidth: 1080, margin: "0 auto", ...revealStyle("how-we-work") },
+      testimonialsWrapStyle: { maxWidth: 960, margin: "0 auto", textAlign: "center", ...revealStyle("testimonials") },
       goServices: () => this.scrollToId("services"),
       openModal: () => this.setState({ modal: true, submitted: false }),
       closeModal: () => this.setState({ modal: false }),
@@ -617,18 +681,23 @@ class Component extends DCLogic {
       steps: STEPS.map((p, i) => ({
         num: p.num, title: p.title, paths: p.paths,
         select: () => this.setState({ step: i }),
-        dotBg: i === st.step ? "var(--grad-brand)" : "#FFFFFF",
+        dotBg: i === st.step ? "var(--grad-brand)" : "rgba(11,92,248,.06)",
         dotBorder: i === st.step ? "transparent" : "rgba(11,92,248,.20)",
         dotColor: i === st.step ? "#FFFFFF" : "var(--brand)",
         dotShadow: i === st.step ? "0 10px 26px rgba(11,92,248,.35)" : "0 2px 10px rgba(11,34,80,.07)",
         numColor: i === st.step ? "var(--brand)" : "rgba(11,34,80,.35)",
-        titleColor: i === st.step ? "var(--text-on-light)" : "var(--text-secondary-on-light)"
+        titleColor: i === st.step ? "var(--text-on-light)" : "var(--text-secondary-on-light)",
+        wrapClass: "ebb-step" + (i === st.step ? " is-active" : ""),
+        revealOpacity: revealed.has("how-we-work") ? 1 : 0,
+        revealTransform: revealed.has("how-we-work") ? "translateY(0)" : "translateY(20px)",
+        revealDelay: (i * 70) + "ms"
       })),
       processProgress: (st.step / (STEPS.length - 1)) * 88 + "%",
       activeStepNum: active.num,
       activeStepTitle: active.title,
       activeStepDetail: active.detail,
       activeStepChips: active.chips,
+      activeStepAnim: (st.step % 2 === 0 ? "ebbStepInA" : "ebbStepInB") + " 380ms cubic-bezier(.16,1,.3,1)",
 
       activeQuote: t.quote,
       activeAuthor: t.author,
