@@ -392,7 +392,7 @@ function Footer({
       margin: "0 auto",
       padding: "56px var(--container-pad) 28px",
       display: "grid",
-      gridTemplateColumns: "1.6fr repeat(4, 1fr) 1.4fr",
+      gridTemplateColumns: "1.6fr repeat(3, 1fr) 1.4fr",
       gap: 32
     }
   }, /*#__PURE__*/React.createElement("div", {

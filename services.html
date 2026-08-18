@@ -25,13 +25,15 @@
   a:hover { color:var(--blue-300); }
   @keyframes ebbGlow { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:.85; transform:scale(1.04); } }
   @keyframes ebbRise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+  .ebb-nav img { height: 46px !important; width: auto; }
+  .ebb-footer img { height: 60px !important; width: auto; }
 </style>
 </helmet>
 
 <div style="background:#05080F; font-family:var(--font-body); color:var(--text-primary); overflow-x:hidden">
 
   <div style="position:sticky; top:0; zIndex:80">
-    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
+    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" class="ebb-nav" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
   </div>
 
   <!-- ================= HERO ================= -->
@@ -357,7 +359,7 @@
     </div>
   </section>
 
-  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
+  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" class="ebb-footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" socials="{{ noSocials }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
 
   <!-- ================= BOOKING MODAL ================= -->
   <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
@@ -447,9 +449,9 @@ class Component extends DCLogic {
       footerColumns: [
         { title: "Company", links: ["About Us", "Case Studies", "Blog", "Careers"] },
         { title: "Services", links: ["Private Label Launch", "Amazon Advertising", "Walmart Management", "eBay Management", "Shopify Growth"] },
-        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] },
-        { title: "Resources", links: ["Blog", "Guides", "Tools", "FAQs"] }
+        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] }
       ],
+      noSocials: [],
       footerContact: { email: "hello@ecombigbull.com", phone: "+1 (888) 123-4567", hours: "Mon–Fri: 9AM – 6PM EST", location: "New York, NY" }
     };
   }

@@ -31,14 +31,16 @@
   @keyframes ebbStepInB { from { opacity:0; transform:translateY(-12px); } to { opacity:1; transform:translateY(0); } }
 
   .ebb-nav a:hover { color: var(--brand) !important; }
+  .ebb-nav img { height: 46px !important; width: auto; }
+  .ebb-footer img { height: 60px !important; width: auto; }
 
   .ebb-step:not(.is-active):hover .ebb-step-dot { border-color:var(--brand); background:rgba(11,92,248,.14); box-shadow:0 8px 22px rgba(11,92,248,.24); transform:scale(1.08); }
   .ebb-step:not(.is-active):hover .ebb-step-title,
   .ebb-step:not(.is-active):hover .ebb-step-num { color:var(--brand); }
 
-  .ebb-why-card { transition:transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out), border-color 240ms var(--ease-out); }
-  .ebb-why-card:hover { transform:translateY(-4px); box-shadow:0 16px 36px rgba(11,92,248,.16); border-color:rgba(11,92,248,.35); }
-  .ebb-why-card:hover .ebb-why-icon { background:rgba(11,92,248,.18); color:var(--brand); }
+  .ebb-why-card { transition:transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out), border-color 240ms var(--ease-out), background 240ms var(--ease-out); }
+  .ebb-why-card:hover { transform:translateY(-6px); box-shadow:0 20px 46px rgba(11,92,248,.22); border-color:var(--brand); background:linear-gradient(160deg, rgba(11,92,248,.14) 0%, rgba(11,92,248,.04) 100%); }
+  .ebb-why-card:hover .ebb-why-icon { background:var(--brand); color:#FFFFFF; box-shadow:0 8px 20px rgba(11,92,248,.35); }
 
   @media (prefers-reduced-motion: reduce) {
     * { animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
@@ -173,9 +175,9 @@
             </div>
             <div style="font-family:var(--font-display); font-weight:700; font-size:16px; line-height:1.3; color:var(--text-on-light)">{{ s.title }}</div>
             <div style="font-size:13.5px; line-height:1.55; color:var(--text-secondary-on-light); flex:1">{{ s.desc }}</div>
-            <div style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:800; color:var(--brand)">Learn More
+            <a href="{{ s.href }}" style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:800; color:var(--brand)">Learn More
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
-            </div>
+            </a>
           </div>
         </sc-for>
       </div>
@@ -226,7 +228,7 @@
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px">
         <sc-for list="{{ whyItems }}" as="w" hint-placeholder-count="5">
           <div class="ebb-why-card" style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:14px; padding:24px; box-shadow:0 2px 14px rgba(11,34,80,.05)">
-            <div class="ebb-why-icon" style="width:40px; height:40px; border-radius:999px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:14px; transition:background 240ms var(--ease-out), color 240ms var(--ease-out)">
+            <div class="ebb-why-icon" style="width:40px; height:40px; border-radius:999px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:14px; transition:background 240ms var(--ease-out), color 240ms var(--ease-out), box-shadow 240ms var(--ease-out)">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px">
                 <sc-for list="{{ w.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
               </svg>
@@ -352,7 +354,7 @@
     </div>
   </section>
 
-  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
+  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" class="ebb-footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" socials="{{ noSocials }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
 
   <!-- ================= BOOKING MODAL ================= -->
   <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
@@ -423,16 +425,16 @@ const P = {
 const ALL_P = ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"];
 
 const SERVICES = [
-  { title: "Private Label Launch", desc: "From product research to brand launch and ranking.", tags: ["Amazon", "Walmart", "Shopify", "Strategy"], paths: P.rocket },
-  { title: "Amazon Management", desc: "FBA, FBM, PPC, SEO and full account management.", tags: ["Amazon"], paths: P.pkg },
-  { title: "eBay Management", desc: "Store setup, listing optimization and performance marketing.", tags: ["eBay"], paths: P.tag },
-  { title: "Walmart Management", desc: "WFS, listings, ads and account health management.", tags: ["Walmart"], paths: P.store },
-  { title: "TikTok Shop Management", desc: "Store setup, creator content, ads and growth strategies.", tags: ["TikTok Shop"], paths: P.mega },
-  { title: "Shopify Growth", desc: "Store development, CRO and performance marketing.", tags: ["Shopify"], paths: P.trend },
-  { title: "Product Research", desc: "High-demand product research and demand validation.", tags: ALL_P.concat(["Strategy"]), paths: P.search },
-  { title: "Listing Optimization", desc: "SEO-optimized listings that convert and rank higher.", tags: ALL_P.concat(["Strategy"]), paths: P.list },
-  { title: "PPC & Advertising", desc: "Data-driven ad campaigns built for maximum ROAS.", tags: ["Amazon", "Walmart", "TikTok Shop", "Shopify", "Strategy"], paths: P.mega },
-  { title: "Store Audit", desc: "In-depth audit to identify gaps and growth opportunities.", tags: ALL_P.concat(["Strategy"]), paths: P.clip }
+  { title: "Private Label Launch", desc: "From product research to brand launch and ranking.", tags: ["Amazon", "Walmart", "Shopify", "Strategy"], paths: P.rocket, link: "private-label" },
+  { title: "Amazon Management", desc: "FBA, FBM, PPC, SEO and full account management.", tags: ["Amazon"], paths: P.pkg, link: "marketplaces" },
+  { title: "eBay Management", desc: "Store setup, listing optimization and performance marketing.", tags: ["eBay"], paths: P.tag, link: "marketplaces" },
+  { title: "Walmart Management", desc: "WFS, listings, ads and account health management.", tags: ["Walmart"], paths: P.store, link: "marketplaces" },
+  { title: "TikTok Shop Management", desc: "Store setup, creator content, ads and growth strategies.", tags: ["TikTok Shop"], paths: P.mega, link: "marketplaces" },
+  { title: "Shopify Growth", desc: "Store development, CRO and performance marketing.", tags: ["Shopify"], paths: P.trend, link: "shopify" },
+  { title: "Product Research", desc: "High-demand product research and demand validation.", tags: ALL_P.concat(["Strategy"]), paths: P.search, link: "foundations" },
+  { title: "Listing Optimization", desc: "SEO-optimized listings that convert and rank higher.", tags: ALL_P.concat(["Strategy"]), paths: P.list, link: "foundations" },
+  { title: "PPC & Advertising", desc: "Data-driven ad campaigns built for maximum ROAS.", tags: ["Amazon", "Walmart", "TikTok Shop", "Shopify", "Strategy"], paths: P.mega, link: "amazon-advertising" },
+  { title: "Store Audit", desc: "In-depth audit to identify gaps and growth opportunities.", tags: ALL_P.concat(["Strategy"]), paths: P.clip, link: "foundations" }
 ];
 
 const TABS = ["All", "Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify", "Strategy"];
@@ -463,10 +465,10 @@ const WHY = [
 ];
 
 const RESULTS = [
-  { value: "$3.2M+", label: "Revenue generated for a single Amazon brand", seed: 1 },
-  { value: "400%", label: "Average sales growth within 6 months", seed: 2 },
-  { value: "200K+", label: "Orders managed across all platforms", seed: 3 },
-  { value: "50+", label: "Brands successfully launched", seed: 4 }
+  { prefix: "$", target: 3.2, decimals: 1, suffix: "M+", label: "Revenue generated for a single Amazon brand", seed: 1 },
+  { prefix: "", target: 400, decimals: 0, suffix: "%", label: "Average sales growth within 6 months", seed: 2 },
+  { prefix: "", target: 200, decimals: 0, suffix: "K+", label: "Orders managed across all platforms", seed: 3 },
+  { prefix: "", target: 50, decimals: 0, suffix: "+", label: "Brands successfully launched", seed: 4 }
 ];
 
 const TESTIMONIALS = [
@@ -499,7 +501,8 @@ class Component extends DCLogic {
     this.angle = 0;
     this.counted = false;
     this.prefersReducedMotion = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    this.state = { scrolled: false, tab: "All", hovered: -1, step: 0, testi: 0, chip: 0, paused: false, modal: false, submitted: false, progress: 0, navActive: 0, revealed: new Set() };
+    this.resultsCounted = false;
+    this.state = { scrolled: false, tab: "All", hovered: -1, step: 0, testi: 0, chip: 0, paused: false, modal: false, submitted: false, progress: 0, navActive: 0, revealed: new Set(), resultsProgress: this.prefersReducedMotion ? 1 : 0 };
   }
 
   componentDidMount() {
@@ -517,11 +520,12 @@ class Component extends DCLogic {
 
     const revealIds = ["services", "new-york", "why-choose", "results", "how-we-work", "testimonials"];
     if (this.prefersReducedMotion || !("IntersectionObserver" in window)) {
-      this.setState({ revealed: new Set(revealIds) });
+      this.setState({ revealed: new Set(revealIds), resultsProgress: 1 });
     } else {
       this.io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
+            if (entry.target.id === "results") this.runResultsCounter();
             this.setState((s) => {
               const next = new Set(s.revealed);
               next.add(entry.target.id);
@@ -584,6 +588,18 @@ class Component extends DCLogic {
     requestAnimationFrame(step);
   }
 
+  runResultsCounter() {
+    if (this.resultsCounted) return;
+    this.resultsCounted = true;
+    const start = performance.now(), dur = 1400;
+    const step = (t) => {
+      const p = Math.min(1, (t - start) / dur);
+      this.setState({ resultsProgress: 1 - Math.pow(1 - p, 3) });
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
   scrollToId(id) {
     const el = document.getElementById(id);
     if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: this.prefersReducedMotion ? "auto" : "smooth" });
@@ -594,6 +610,7 @@ class Component extends DCLogic {
     const tab = st.tab;
     const visible = SERVICES.filter((s) => tab === "All" || s.tags.indexOf(tab) !== -1).map((s, i) => ({
       title: s.title, desc: s.desc, paths: s.paths,
+      href: "services.html#" + s.link,
       enter: () => this.setState({ hovered: i }),
       leave: () => this.setState({ hovered: -1 }),
       border: st.hovered === i ? "rgba(11,92,248,.45)" : "rgba(11,34,80,.08)",
@@ -675,7 +692,8 @@ class Component extends DCLogic {
       whyItems: WHY,
       results: RESULTS.map((r) => {
         const s = spark(r.seed);
-        return { value: r.value, label: r.label, gradId: "spark" + r.seed, fill: "url(#spark" + r.seed + ")", line: s.line, area: s.area };
+        const value = r.prefix + (r.target * st.resultsProgress).toFixed(r.decimals) + r.suffix;
+        return { value: value, label: r.label, gradId: "spark" + r.seed, fill: "url(#spark" + r.seed + ")", line: s.line, area: s.area };
       }),
 
       steps: STEPS.map((p, i) => ({
@@ -715,9 +733,9 @@ class Component extends DCLogic {
       footerColumns: [
         { title: "Company", links: ["About Us", "Case Studies", "Blog", "Careers"] },
         { title: "Services", links: ["Amazon Management", "eBay Management", "Walmart Management", "Shopify Growth", "TikTok Shop Management"] },
-        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] },
-        { title: "Resources", links: ["Blog", "Guides", "Tools", "FAQs"] }
+        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] }
       ],
+      noSocials: [],
       footerContact: { email: "hello@ecombigbull.com", phone: "+1 (888) 123-4567", hours: "Mon–Fri: 9AM – 6PM EST", location: "New York, NY" }
     };
   }
