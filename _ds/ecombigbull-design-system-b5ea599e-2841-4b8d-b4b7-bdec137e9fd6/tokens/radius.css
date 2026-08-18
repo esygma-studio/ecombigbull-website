@@ -1,0 +1,10 @@
+/* RADIUS */
+:root {
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;   /* default card / button */
+  --radius-lg: 18px;
+  --radius-xl: 24px;   /* large panels / CTA banner */
+  --radius-2xl: 32px;
+  --radius-pill: 999px; /* badges, pill buttons, icon chips */
+}

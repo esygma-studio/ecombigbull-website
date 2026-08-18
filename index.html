@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcomBigBull</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/colors.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/typography.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/radius.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/shadow.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/effects.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/styles.css">
+<script src="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/_ds_bundle.js"></script>
+<style>
+  html, body { margin:0; padding:0; background:#05080F; }
+  * { box-sizing:border-box; }
+  a { color:var(--blue-400); text-decoration:none; }
+  a:hover { color:var(--blue-300); }
+  @keyframes ebbGlow { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:.85; transform:scale(1.04); } }
+  @keyframes ebbRise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+</style>
+</helmet>
+
+<div style="background:#05080F; font-family:var(--font-body); color:var(--text-primary); overflow-x:hidden">
+
+  <div style="position:sticky; top:0; zIndex:80">
+    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section data-screen-label="Hero" style="position:relative; padding:64px 32px 0; overflow:hidden">
+    <div style="position:absolute; inset:0; background-image:url('assets/city/nyc-skyline.jpg'); background-size:cover; background-position:center 65%; opacity:.20; filter:saturate(.5)"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg,rgba(5,8,15,.86) 0%,rgba(5,8,15,.72) 40%,#05080F 92%)"></div>
+    <div style="position:absolute; left:58%; top:12%; width:640px; height:640px; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.30) 0%,rgba(11,92,248,0) 68%); animation:ebbGlow 6s ease-in-out infinite"></div>
+
+    <div style="position:relative; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:48px; align-items:center; min-height:600px">
+      <div>
+        <div style="display:inline-flex; align-items:center; gap:10px; padding:7px 16px 7px 12px; border-radius:999px; background:rgba(11,92,248,.12); border:1px solid rgba(11,92,248,.45); margin-bottom:26px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><path d="M12 13a3 3 0 100-6 3 3 0 000 6z"></path></svg>
+          <span style="font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#9EC1FF">New York Based · Serving Clients Worldwide</span>
+        </div>
+
+        <h1 style="font-family:var(--font-display); font-weight:800; font-size:clamp(40px,5.2vw,74px); line-height:1.04; letter-spacing:-.03em; margin:0 0 22px">
+          We Build.<br>We Manage.<br><span style="color:var(--brand)">You Grow.</span>
+        </h1>
+
+        <p style="font-size:17px; line-height:1.65; color:var(--text-secondary); max-width:520px; margin:0 0 32px">
+          A US-based eCommerce growth partner. We help brands launch, scale and manage profitable stores across Amazon, eBay, Walmart, TikTok Shop and Shopify — with data-driven strategy and proven results.
+        </p>
+
+        <div style="display:flex; gap:14px; flex-wrap:wrap; margin-bottom:36px">
+          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="primary" size="lg" on-click="{{ openModal }}" hint-size="auto,52px">Book a Free Strategy Call</x-import>
+          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="secondary" size="lg" on-click="{{ goServices }}" hint-size="auto,52px">Explore Services</x-import>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:14px">
+          <div style="display:flex">
+            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;background:linear-gradient(140deg,#1A2440,#0F1728);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#9EC1FF">JD</div>
+            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;background:linear-gradient(140deg,#1A2440,#0F1728);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#9EC1FF;margin-left:-12px">SK</div>
+            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;background:linear-gradient(140deg,#1A2440,#0F1728);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#9EC1FF;margin-left:-12px">MR</div>
+            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;margin-left:-12px;background:var(--grad-brand);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800">120+</div>
+          </div>
+          <div style="font-size:13px; line-height:1.4; color:var(--text-muted)">Trusted by 120+<br>eCommerce brands worldwide</div>
+        </div>
+      </div>
+
+      <!-- Orbit -->
+      <div style="display:flex; justify-content:center">
+        <div onMouseEnter="{{ pauseOrbit }}" onMouseLeave="{{ resumeOrbit }}" style="position:relative; width:min(440px,100%); aspect-ratio:1; flex-shrink:0">
+          <div style="position:absolute; inset:11.8%; border-radius:999px; border:1px solid rgba(11,92,248,.28); background:radial-gradient(circle,rgba(11,92,248,.16) 0%,rgba(11,92,248,0) 70%)"></div>
+          <div style="position:absolute; inset:21.8%; border-radius:999px; border:1px dashed rgba(96,165,250,.18)"></div>
+          <div style="position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:52.3%; aspect-ratio:1; display:flex; align-items:center; justify-content:center">
+            <div style="position:absolute; inset:0; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.38) 0%,rgba(11,92,248,0) 70%)"></div>
+            <img src="assets/bull-mark.png" alt="EcomBigBull" style="position:relative; width:91%; height:auto; filter:drop-shadow(0 12px 40px rgba(11,92,248,.55))">
+          </div>
+
+          <div ref="{{ ringRef }}" style="position:absolute; inset:0">
+            <div style="position:absolute; left:41.36%; top:1.59%; width:17.27%; aspect-ratio:1">
+              <div ref="{{ chipRef0 }}" onMouseEnter="{{ hoverChip0 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
+                <img src="assets/platforms/amazon.svg" alt="Amazon" style="width:52%; height:52%; object-fit:contain">
+              </div>
+            </div>
+            <div style="position:absolute; left:79.09%; top:29.09%; width:17.27%; aspect-ratio:1">
+              <div ref="{{ chipRef1 }}" onMouseEnter="{{ hoverChip1 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
+                <img src="assets/platforms/walmart.svg" alt="Walmart" style="width:52%; height:52%; object-fit:contain">
+              </div>
+            </div>
+            <div style="position:absolute; left:64.77%; top:73.64%; width:17.27%; aspect-ratio:1">
+              <div ref="{{ chipRef2 }}" onMouseEnter="{{ hoverChip2 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
+                <img src="assets/platforms/shopify.svg" alt="Shopify" style="width:52%; height:52%; object-fit:contain">
+              </div>
+            </div>
+            <div style="position:absolute; left:17.95%; top:73.64%; width:17.27%; aspect-ratio:1">
+              <div ref="{{ chipRef3 }}" onMouseEnter="{{ hoverChip3 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
+                <img src="assets/platforms/tiktok.svg" alt="TikTok Shop" style="width:52%; height:52%; object-fit:contain">
+              </div>
+            </div>
+            <div style="position:absolute; left:3.64%; top:29.09%; width:17.27%; aspect-ratio:1">
+              <div ref="{{ chipRef4 }}" onMouseEnter="{{ hoverChip4 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
+                <img src="assets/platforms/ebay.svg" alt="eBay" style="width:52%; height:52%; object-fit:contain">
+              </div>
+            </div>
+          </div>
+
+          <div style="position:absolute; left:50%; bottom:-6px; transform:translateX(-50%); padding:9px 18px; border-radius:999px; background:rgba(15,23,40,.9); border:1px solid rgba(11,92,248,.4); backdrop-filter:blur(14px); white-space:nowrap">
+            <span style="font-size:13px; font-weight:700; color:#FFFFFF">{{ activePlatformName }}</span>
+            <span style="font-size:13px; color:var(--text-muted)"> · {{ activePlatformNote }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stat row -->
+    <div ref="{{ statsRef }}" style="position:relative; max-width:1200px; margin:56px auto 0; display:grid; grid-template-columns:repeat(4,1fr); gap:20px; padding-bottom:76px">
+      <sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
+        <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.StatCard" value="{{ s.display }}" label="{{ s.label }}" hint-size="100%,104px"></x-import>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ================= PLATFORM STRIP (white band) ================= -->
+  <div style="position:relative; background:linear-gradient(180deg,#05080F 0%,#05080F 50%,#FFFFFF 50%,#FFFFFF 100%); padding:0 32px">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.PlatformStrip" theme="light" logo-base="assets/platforms" hint-size="100%,150px"></x-import>
+    </div>
+  </div>
+
+  <!-- ================= SERVICES (light) ================= -->
+  <section id="services" data-screen-label="Services" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:88px 32px 96px">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Our Services</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(30px,3.5vw,46px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 8px">End-to-End eCommerce Solutions</h2>
+      <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 auto 34px; max-width:600px">Pick a marketplace and see exactly what we run for you.</p>
+
+      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-bottom:38px">
+        <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="7">
+          <button onClick="{{ t.select }}" style="padding:10px 20px; border-radius:999px; font-family:var(--font-body); font-size:14px; font-weight:700; cursor:pointer; border:1px solid {{ t.border }}; background:{{ t.bg }}; color:{{ t.color }}; box-shadow:{{ t.shadow }}; transition:all 220ms var(--ease-out)">{{ t.label }}</button>
+        </sc-for>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); justify-content:center; gap:20px">
+        <sc-for list="{{ visibleServices }}" as="s" hint-placeholder-count="10">
+          <div onMouseEnter="{{ s.enter }}" onMouseLeave="{{ s.leave }}" style="background:#FFFFFF; border:1px solid {{ s.border }}; border-radius:14px; padding:22px; display:flex; flex-direction:column; gap:12px; box-shadow:{{ s.shadow }}; transform:{{ s.lift }}; transition:all 220ms var(--ease-out); cursor:pointer">
+            <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px">
+                <sc-for list="{{ s.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
+              </svg>
+            </div>
+            <div style="font-family:var(--font-display); font-weight:700; font-size:16px; line-height:1.3; color:var(--text-on-light)">{{ s.title }}</div>
+            <div style="font-size:13.5px; line-height:1.55; color:var(--text-secondary-on-light); flex:1">{{ s.desc }}</div>
+            <div style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:800; color:var(--brand)">Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEW YORK (dark) ================= -->
+  <sc-if value="{{ showNewYork }}" hint-placeholder-val="{{ true }}">
+    <section data-screen-label="New York" style="position:relative; background:#05080F; padding:96px 32px; overflow:hidden">
+      <div style="position:absolute; inset:0; background-image:url('assets/city/nyc-times.jpg'); background-size:cover; background-position:center; opacity:.28"></div>
+      <div style="position:absolute; inset:0; background:linear-gradient(90deg,#05080F 18%,rgba(5,8,15,.72) 55%,rgba(5,8,15,.55) 100%)"></div>
+      <div style="position:relative; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center">
+        <div>
+          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="left" hint-size="100%,16px">US Based · New York</x-import>
+          <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(30px,3.6vw,48px); line-height:1.1; letter-spacing:-.03em; margin:14px 0 20px">A US Company You<br>Can Meet in Person.</h2>
+          <p style="font-size:16.5px; line-height:1.7; color:var(--text-secondary); max-width:520px; margin:0 0 30px">
+            Our founder is based in New York, so you are hiring a US company with a real address and a real person you can sit across from — not an anonymous offshore team. Behind that base is a global team running stores for brands across the US and 15+ countries.
+          </p>
+          <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:560px">
+            <sc-for list="{{ nyFacts }}" as="f" hint-placeholder-count="3">
+              <div style="background:var(--surface-card); border:1px solid var(--border); border-radius:14px; padding:18px">
+                <div style="font-family:var(--font-display); font-weight:800; font-size:24px; color:#FFFFFF; margin-bottom:4px">{{ f.value }}</div>
+                <div style="font-size:12.5px; line-height:1.4; color:var(--text-muted)">{{ f.label }}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="position:relative; border-radius:24px; overflow:hidden; border:1px solid rgba(11,92,248,.35); box-shadow:0 30px 80px rgba(0,0,0,.6)">
+          <img src="assets/city/nyc-skyline.jpg" alt="New York skyline" style="width:100%; height:420px; object-fit:cover; display:block; filter:saturate(.85)">
+          <div style="position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,92,248,.18) 0%,rgba(5,8,15,.85) 100%)"></div>
+          <div style="position:absolute; left:24px; bottom:24px; right:24px; display:flex; align-items:center; gap:12px; padding:16px 18px; border-radius:14px; background:rgba(15,23,40,.82); border:1px solid rgba(11,92,248,.4); backdrop-filter:blur(14px)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px;flex-shrink:0"><path d="M12 22a10 10 0 100-20 10 10 0 000 20z"></path><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"></path></svg>
+            <div>
+              <div style="font-size:14px; font-weight:800; color:#FFFFFF">New York base. Global team. Clients worldwide.</div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- ================= WHY CHOOSE (light) ================= -->
+  <section style="background:#F4F7FE; padding:90px 32px">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Why Choose EcomBigBull</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 40px">An Operator, Not a Vendor</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px">
+        <sc-for list="{{ whyItems }}" as="w" hint-placeholder-count="5">
+          <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:14px; padding:24px; box-shadow:0 2px 14px rgba(11,34,80,.05)">
+            <div style="width:40px; height:40px; border-radius:999px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:14px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px">
+                <sc-for list="{{ w.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
+              </svg>
+            </div>
+            <div style="font-family:var(--font-display); font-weight:700; font-size:15.5px; color:var(--text-on-light); margin-bottom:7px">{{ w.title }}</div>
+            <div style="font-size:13.5px; line-height:1.55; color:var(--text-secondary-on-light)">{{ w.desc }}</div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESULTS (dark) ================= -->
+  <section id="results" data-screen-label="Results" style="background:var(--navy-950); padding:92px 32px; border-top:1px solid var(--border)">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Proven Results</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; text-align:center; margin:14px 0 40px">Our Success Speaks</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px">
+        <sc-for list="{{ results }}" as="r" hint-placeholder-count="4">
+          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Card" padding="md" interactive="{{ true }}" hint-size="100%,190px">
+            <div style="font-family:var(--font-display); font-weight:800; font-size:34px; letter-spacing:-.02em; color:#FFFFFF">{{ r.value }}</div>
+            <div style="font-size:13.5px; line-height:1.5; color:var(--text-muted); margin-top:6px">{{ r.label }}</div>
+            <svg viewBox="0 0 240 56" preserveAspectRatio="none" style="width:100%; height:56px; margin-top:18px; display:block">
+              <defs><linearGradient id="{{ r.gradId }}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0B5CF8" stop-opacity="0.45"></stop><stop offset="100%" stop-color="#0B5CF8" stop-opacity="0"></stop></linearGradient></defs>
+              <path d="{{ r.area }}" fill="{{ r.fill }}"></path>
+              <path d="{{ r.line }}" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </x-import>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS (light, interactive) ================= -->
+  <section style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:90px 32px">
+    <div style="max-width:1080px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Our Process</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 8px">How We Work</h2>
+      <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 0 44px">Click any step to see what happens inside it.</p>
+
+      <div style="position:relative; display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin-bottom:34px">
+        <div style="position:absolute; left:6%; right:6%; top:28px; height:2px; background:rgba(11,92,248,.16)"></div>
+        <div style="position:absolute; left:6%; top:28px; height:2px; width:{{ processProgress }}; background:var(--brand); transition:width 320ms var(--ease-out)"></div>
+        <sc-for list="{{ steps }}" as="p" hint-placeholder-count="6">
+          <div onClick="{{ p.select }}" style="position:relative; display:flex; flex-direction:column; align-items:center; gap:10px; cursor:pointer">
+            <div style="width:56px; height:56px; border-radius:999px; display:flex; align-items:center; justify-content:center; background:{{ p.dotBg }}; border:2px solid {{ p.dotBorder }}; color:{{ p.dotColor }}; box-shadow:{{ p.dotShadow }}; transition:all 220ms var(--ease-out)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px">
+                <sc-for list="{{ p.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
+              </svg>
+            </div>
+            <div style="font-size:11px; font-weight:800; letter-spacing:.14em; color:{{ p.numColor }}">{{ p.num }}</div>
+            <div style="font-size:13.5px; font-weight:700; text-align:center; line-height:1.3; color:{{ p.titleColor }}">{{ p.title }}</div>
+          </div>
+        </sc-for>
+      </div>
+
+      <div style="background:#FFFFFF; border:1px solid rgba(11,92,248,.18); border-radius:24px; padding:34px 38px; box-shadow:0 18px 50px rgba(11,34,80,.08); display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:start">
+        <div style="font-family:var(--font-display); font-weight:800; font-size:64px; line-height:1; color:rgba(11,92,248,.18)">{{ activeStepNum }}</div>
+        <div>
+          <div style="font-family:var(--font-display); font-weight:800; font-size:24px; color:var(--text-on-light); margin-bottom:10px">{{ activeStepTitle }}</div>
+          <p style="font-size:15.5px; line-height:1.65; color:var(--text-secondary-on-light); margin:0 0 16px; max-width:720px">{{ activeStepDetail }}</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px">
+            <sc-for list="{{ activeStepChips }}" as="c" hint-placeholder-count="3">
+              <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">{{ c }}</span>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS (light) ================= -->
+  <section style="background:#F4F7FE; padding:90px 32px">
+    <div style="max-width:960px; margin:0 auto; text-align:center">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Client Testimonials</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); margin:14px 0 38px">What Our Clients Say</h2>
+
+      <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; padding:46px 52px; box-shadow:0 20px 60px rgba(11,34,80,.09); position:relative">
+        <div style="font-family:var(--font-display); font-size:72px; line-height:.6; color:rgba(11,92,248,.18); margin-bottom:14px">“</div>
+        <p style="font-family:var(--font-display); font-weight:600; font-size:clamp(18px,2vw,23px); line-height:1.5; letter-spacing:-.015em; color:var(--text-on-light); margin:0 0 26px; text-wrap:pretty">{{ activeQuote }}</p>
+        <div style="display:flex; align-items:center; justify-content:center; gap:14px">
+          <div style="width:52px; height:52px; border-radius:999px; background:linear-gradient(140deg,rgba(11,92,248,.18),rgba(11,92,248,.06)); border:1px solid rgba(11,92,248,.22); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-size:16px; font-weight:800; color:var(--brand)">{{ activeInitials }}</div>
+          <div style="text-align:left">
+            <div style="font-size:15px; font-weight:800; color:var(--text-on-light)">{{ activeAuthor }}</div>
+            <div style="font-size:13px; color:var(--text-secondary-on-light)">{{ activeRole }}</div>
+          </div>
+          <div style="display:flex; gap:3px; margin-left:8px; color:var(--gold)">
+            <sc-for list="{{ fiveStars }}" as="st" hint-placeholder-count="5">
+              <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:center; gap:10px; margin-top:26px">
+        <sc-for list="{{ dots }}" as="d" hint-placeholder-count="3">
+          <button onClick="{{ d.select }}" style="width:{{ d.w }}; height:9px; border-radius:999px; border:none; cursor:pointer; background:{{ d.bg }}; transition:all 220ms var(--ease-out)"></button>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA (dark) ================= -->
+  <section style="background:var(--navy-950); padding:88px 32px">
+    <div style="max-width:1200px; margin:0 auto; position:relative; overflow:hidden; border-radius:24px; border:1px solid rgba(11,92,248,.4); background:linear-gradient(120deg,#0A2B7A 0%,#0B5CF8 55%,#0A3FB0 100%); padding:52px 56px; display:grid; grid-template-columns:minmax(0,1.2fr) auto; gap:40px; align-items:center; box-shadow:0 30px 80px rgba(11,92,248,.28)">
+      <div style="position:absolute; right:-40px; bottom:-30px; width:340px; opacity:.16"><img src="assets/bull-mark.png" alt="" style="width:100%"></div>
+      <div style="position:relative">
+        <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(25px,3.1vw,38px); line-height:1.18; letter-spacing:-.025em; margin:0 0 12px">Ready to Build, Manage &amp; Grow<br>Your eCommerce Business?</h2>
+        <p style="font-size:16px; color:rgba(255,255,255,.86); margin:0 0 24px">Book a free strategy call with our US-based team today.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:22px">
+          <sc-for list="{{ assurances }}" as="a" hint-placeholder-count="3">
+            <div style="display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; color:rgba(255,255,255,.92)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M20 6L9 17l-5-5"></path></svg>{{ a }}
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="position:relative">
+        <button onClick="{{ openModal }}" style="padding:18px 34px; border-radius:999px; border:none; background:#FFFFFF; color:#0A3FB0; font-family:var(--font-body); font-size:16px; font-weight:800; cursor:pointer; box-shadow:0 14px 40px rgba(0,0,0,.28); white-space:nowrap">Book Free Strategy Call</button>
+      </div>
+    </div>
+  </section>
+
+  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
+
+  <!-- ================= BOOKING MODAL ================= -->
+  <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeModal }}" style="position:fixed; inset:0; z-index:200; background:rgba(3,6,12,.78); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; padding:24px">
+      <div onClick="{{ stop }}" style="width:100%; max-width:520px; background:var(--navy-800); border:1px solid rgba(11,92,248,.35); border-radius:24px; padding:34px; box-shadow:0 40px 100px rgba(0,0,0,.7); animation:ebbRise 260ms var(--ease-out)">
+        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; padding:20px 0">
+            <div style="width:62px; height:62px; border-radius:999px; background:rgba(11,92,248,.14); display:flex; align-items:center; justify-content:center; margin:0 auto 18px; color:var(--brand)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px"><path d="M20 6L9 17l-5-5"></path></svg>
+            </div>
+            <div style="font-family:var(--font-display); font-weight:800; font-size:24px; margin-bottom:8px">You're on the calendar.</div>
+            <p style="font-size:15px; color:var(--text-secondary); margin:0 0 22px">Our team will reach out within one business day.</p>
+            <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="secondary" on-click="{{ closeModal }}" hint-size="auto,44px">Close</x-import>
+          </div>
+        </sc-if>
+        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:22px">
+              <div>
+                <div style="font-family:var(--font-display); font-weight:800; font-size:24px; letter-spacing:-.02em">Book a Free Strategy Call</div>
+                <div style="font-size:14px; color:var(--text-muted); margin-top:6px">30 minutes. No pitch deck. Just your numbers.</div>
+              </div>
+              <button onClick="{{ closeModal }}" style="background:transparent; border:none; color:var(--text-muted); cursor:pointer; padding:4px">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:20px;height:20px"><path d="M18 6L6 18"></path><path d="M6 6l12 12"></path></svg>
+              </button>
+            </div>
+            <div style="display:grid; gap:12px; margin-bottom:20px">
+              <sc-for list="{{ fields }}" as="f" hint-placeholder-count="4">
+                <input placeholder="{{ f.placeholder }}" style="width:100%; padding:14px 16px; border-radius:12px; background:var(--navy-900); border:1px solid var(--border); color:#FFFFFF; font-family:var(--font-body); font-size:15px; outline:none">
+              </sc-for>
+            </div>
+            <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="primary" size="lg" full-width="{{ true }}" on-click="{{ submit }}" hint-size="100%,52px">Request My Call</x-import>
+            <div style="text-align:center; font-size:12.5px; color:var(--text-tertiary); margin-top:14px">No long-term contract · 100% confidential</div>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- WhatsApp float -->
+  <button onClick="{{ openModal }}" title="Chat on WhatsApp" style="position:fixed; right:24px; bottom:24px; z-index:150; width:56px; height:56px; border-radius:999px; border:none; background:var(--whatsapp); cursor:pointer; box-shadow:0 12px 34px rgba(37,211,102,.4); display:flex; align-items:center; justify-content:center">
+    <svg viewBox="0 0 24 24" fill="#FFFFFF" style="width:28px;height:28px"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"></path></svg>
+  </button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;orbitSpeed&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;showNewYork&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;autoRotateTestimonials&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
+const P = {
+  rocket: ["M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z","M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z","M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0","M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"],
+  pkg: ["M16.5 9.4L7.5 4.21","M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z","M3.27 6.96L12 12.01l8.73-5.05","M12 22.08V12"],
+  tag: ["M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z","M7 7h.01"],
+  store: ["M2 7l1.8-4h16.4L22 7","M2 7h20v2.5a3.2 3.2 0 01-6.4 0 3.2 3.2 0 01-6.4 0 3.2 3.2 0 01-6.4 0V7z","M4 12v9h16v-9","M9 21v-5h6v5"],
+  search: ["M11 19a8 8 0 100-16 8 8 0 000 16z","M21 21l-4.35-4.35"],
+  list: ["M8 6h13","M8 12h13","M8 18h13","M3 6h.01","M3 12h.01","M3 18h.01"],
+  mega: ["M3 11l18-5v12L3 14v-3z","M11.6 16.8a3 3 0 11-5.8-1.6"],
+  clip: ["M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2","M15 2H9a1 1 0 00-1 1v2a1 1 0 001 1h6a1 1 0 001-1V3a1 1 0 00-1-1z","M9 14l2 2 4-4"],
+  trend: ["M22 7l-8.5 8.5-5-5L2 17","M16 7h6v6"],
+  db: ["M3 5a9 3 0 1018 0 9 3 0 10-18 0","M3 5v14a9 3 0 0018 0V5","M3 12a9 3 0 0018 0"],
+  users: ["M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2","M9 11a4 4 0 100-8 4 4 0 000 8z","M23 21v-2a4 4 0 00-3-3.87","M16 3.13a4 4 0 010 7.75"],
+  userCheck: ["M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2","M8.5 11a4 4 0 100-8 4 4 0 000 8z","M17 11l2 2 4-4"],
+  file: ["M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z","M14 2v6h6","M16 13H8","M16 17H8"],
+  cal: ["M8 2v4","M16 2v4","M3 10h18","M21 6a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6z","M9 16l2 2 4-4"],
+  chat: ["M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"],
+  map: ["M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z","M8 2v16","M16 6v16"],
+  wrench: ["M14.7 6.3a4 4 0 105.4 5.4l-2.7-2.7 2.1-2.1-2.7-2.7-2.1 2.1z","M13.5 10.5L4 20a2.1 2.1 0 003 3l9.5-9.5"],
+  gear: ["M12 15a3 3 0 100-6 3 3 0 000 6z","M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 008 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.14.36.44.63.8.76H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"]
+};
+
+const ALL_P = ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"];
+
+const SERVICES = [
+  { title: "Private Label Launch", desc: "From product research to brand launch and ranking.", tags: ["Amazon", "Walmart", "Shopify", "Strategy"], paths: P.rocket },
+  { title: "Amazon Management", desc: "FBA, FBM, PPC, SEO and full account management.", tags: ["Amazon"], paths: P.pkg },
+  { title: "eBay Management", desc: "Store setup, listing optimization and performance marketing.", tags: ["eBay"], paths: P.tag },
+  { title: "Walmart Management", desc: "WFS, listings, ads and account health management.", tags: ["Walmart"], paths: P.store },
+  { title: "TikTok Shop Management", desc: "Store setup, creator content, ads and growth strategies.", tags: ["TikTok Shop"], paths: P.mega },
+  { title: "Shopify Growth", desc: "Store development, CRO and performance marketing.", tags: ["Shopify"], paths: P.trend },
+  { title: "Product Research", desc: "High-demand product research and demand validation.", tags: ALL_P.concat(["Strategy"]), paths: P.search },
+  { title: "Listing Optimization", desc: "SEO-optimized listings that convert and rank higher.", tags: ALL_P.concat(["Strategy"]), paths: P.list },
+  { title: "PPC & Advertising", desc: "Data-driven ad campaigns built for maximum ROAS.", tags: ["Amazon", "Walmart", "TikTok Shop", "Shopify", "Strategy"], paths: P.mega },
+  { title: "Store Audit", desc: "In-depth audit to identify gaps and growth opportunities.", tags: ALL_P.concat(["Strategy"]), paths: P.clip }
+];
+
+const TABS = ["All", "Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify", "Strategy"];
+
+const CHIPS = [
+  { name: "Amazon", note: "FBA · PPC · Brand Registry" },
+  { name: "Walmart", note: "WFS · Listings · Account health" },
+  { name: "Shopify", note: "Builds · CRO · Retention" },
+  { name: "TikTok Shop", note: "Creators · Live · Shop Ads" },
+  { name: "eBay", note: "Store setup · Promoted listings" }
+];
+
+const STEPS = [
+  { num: "01", title: "Free Consultation", paths: P.chat, detail: "A 30-minute call where we look at your current numbers, your category and where the leaks are. You leave with a read on your account whether or not you hire us.", chips: ["Account review", "Category read", "No obligation"] },
+  { num: "02", title: "Strategy & Planning", paths: P.map, detail: "We build a marketplace-by-marketplace growth plan: which SKUs lead, what pricing holds margin, and the 90-day sequence to get there.", chips: ["90-day roadmap", "SKU prioritization", "Margin model"] },
+  { num: "03", title: "Store Setup", paths: P.wrench, detail: "Listings, catalog structure, A+ content, storefront and compliance — built or rebuilt to the standard each marketplace actually rewards.", chips: ["Listings & A+", "Catalog hygiene", "Compliance"] },
+  { num: "04", title: "Launch", paths: P.rocket, detail: "Ranking campaigns, launch ads and review velocity run together so the product lands on page one instead of drifting there.", chips: ["Rank campaigns", "Launch ads", "Review velocity"] },
+  { num: "05", title: "Scale", paths: P.trend, detail: "We push ad spend where ROAS proves out, expand into adjacent marketplaces, and widen the catalog off real demand data.", chips: ["ROAS scaling", "New marketplaces", "Catalog expansion"] },
+  { num: "06", title: "Ongoing Management", paths: P.gear, detail: "A dedicated account manager, weekly performance reports, and same-day answers in your timezone.", chips: ["Dedicated AM", "Weekly reporting", "EST-hours support"] }
+];
+
+const WHY = [
+  { title: "Data-Driven Strategies", desc: "We use advanced analytics to drive measurable growth.", paths: P.db },
+  { title: "Experienced Team", desc: "eCommerce experts with years of proven success.", paths: P.users },
+  { title: "Dedicated Account Manager", desc: "One expert to handle and grow your business.", paths: P.userCheck },
+  { title: "Transparent Reporting", desc: "Real-time insights and clear communication.", paths: P.file },
+  { title: "Weekly Performance Reports", desc: "Stay informed with weekly updates and action plans.", paths: P.cal }
+];
+
+const RESULTS = [
+  { value: "$3.2M+", label: "Revenue generated for a single Amazon brand", seed: 1 },
+  { value: "400%", label: "Average sales growth within 6 months", seed: 2 },
+  { value: "200K+", label: "Orders managed across all platforms", seed: 3 },
+  { value: "50+", label: "Brands successfully launched", seed: 4 }
+];
+
+const TESTIMONIALS = [
+  { quote: "EcomBigBull helped us launch our Amazon brand from scratch and hit $100K/month in revenue within six months. Highly recommended.", author: "John D.", role: "Private Label Brand · USA" },
+  { quote: "Their team is professional, responsive, and delivers real results. Our TikTok Shop is growing like never before.", author: "Sarah K.", role: "DTC Beauty · United Kingdom" },
+  { quote: "Best eCommerce agency we've worked with. Transparent reporting and amazing support — we always know where we stand.", author: "Mike R.", role: "Home Goods · Canada" }
+];
+
+const STATS = [
+  { target: 250, prefix: "", suffix: "+", label: "Stores Managed" },
+  { target: 100, prefix: "$", suffix: "M+", label: "Revenue Generated" },
+  { target: 98, prefix: "", suffix: "%", label: "Client Satisfaction" },
+  { target: 15, prefix: "", suffix: "+", label: "Countries Served" }
+];
+
+function spark(seed) {
+  let v = 26; const pts = [];
+  for (let i = 0; i <= 12; i++) {
+    v = Math.max(8, Math.min(50, v + (Math.sin(i * 1.7 + seed * 2.3) * 6) + i * 0.9));
+    pts.push([i * 20, 56 - v]);
+  }
+  const line = pts.map((p, i) => (i ? "L" : "M") + p[0] + " " + p[1].toFixed(1)).join(" ");
+  return { line: line, area: line + " L240 56 L0 56 Z" };
+}
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.chipEls = [];
+    this.angle = 0;
+    this.counted = false;
+    this.state = { scrolled: false, tab: "All", hovered: -1, step: 0, testi: 0, chip: 0, paused: false, modal: false, submitted: false, progress: 0 };
+  }
+
+  componentDidMount() {
+    this._onScroll = () => {
+      const y = window.scrollY || document.documentElement.scrollTop || 0;
+      if ((y > 12) !== this.state.scrolled) this.setState({ scrolled: y > 12 });
+    };
+    window.addEventListener("scroll", this._onScroll, { passive: true });
+
+    let last = performance.now();
+    const tick = (t) => {
+      const dt = Math.min(50, t - last); last = t;
+      const speed = typeof this.props.orbitSpeed === "number" ? this.props.orbitSpeed : 1;
+      if (!this.state.paused) this.angle += dt * 0.0085 * speed;
+      if (this.ring) this.ring.style.transform = "rotate(" + this.angle + "deg)";
+      for (let i = 0; i < this.chipEls.length; i++) {
+        if (this.chipEls[i]) this.chipEls[i].style.transform = "rotate(" + (-this.angle) + "deg)";
+      }
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+
+    this.startedAt = performance.now();
+    this.watch = setInterval(() => {
+      if (this.counted) { clearInterval(this.watch); return; }
+      const el = this.statsEl;
+      const past = performance.now() - this.startedAt > 2000;
+      if (past || (el && el.getBoundingClientRect().top < window.innerHeight * 0.9)) this.runCounters();
+    }, 200);
+
+    this.timer = setInterval(() => {
+      if (this.props.autoRotateTestimonials === false) return;
+      this.setState((s) => ({ testi: (s.testi + 1) % TESTIMONIALS.length }));
+    }, 7000);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener("scroll", this._onScroll);
+    cancelAnimationFrame(this.raf);
+    clearInterval(this.timer);
+    clearInterval(this.watch);
+  }
+
+  runCounters() {
+    if (this.counted) return;
+    this.counted = true;
+    const start = performance.now(), dur = 1400;
+    const step = (t) => {
+      const p = Math.min(1, (t - start) / dur);
+      this.setState({ progress: 1 - Math.pow(1 - p, 3) });
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  scrollToId(id) {
+    const el = document.getElementById(id);
+    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: "smooth" });
+  }
+
+  renderVals() {
+    const st = this.state;
+    const tab = st.tab;
+    const visible = SERVICES.filter((s) => tab === "All" || s.tags.indexOf(tab) !== -1).map((s, i) => ({
+      title: s.title, desc: s.desc, paths: s.paths,
+      enter: () => this.setState({ hovered: i }),
+      leave: () => this.setState({ hovered: -1 }),
+      border: st.hovered === i ? "rgba(11,92,248,.45)" : "rgba(11,34,80,.08)",
+      shadow: st.hovered === i ? "0 16px 40px rgba(11,92,248,.18)" : "0 2px 14px rgba(11,34,80,.05)",
+      lift: st.hovered === i ? "translateY(-4px)" : "none"
+    }));
+
+    const active = STEPS[st.step];
+    const t = TESTIMONIALS[st.testi];
+
+    return {
+      navLinks: ["Home", "Services"],
+      activeNav: 0,
+      scrolled: st.scrolled,
+      onNav: (i, l) => {
+        if (l === "Services") window.location.href = "services.html";
+        else window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+      goServices: () => this.scrollToId("services"),
+      openModal: () => this.setState({ modal: true, submitted: false }),
+      closeModal: () => this.setState({ modal: false }),
+      stop: (e) => e.stopPropagation(),
+      submit: () => this.setState({ submitted: true }),
+      modalOpen: st.modal,
+      submitted: st.submitted,
+      notSubmitted: !st.submitted,
+      fields: [{ placeholder: "Full name" }, { placeholder: "Work email" }, { placeholder: "Store URL or marketplace" }, { placeholder: "Monthly revenue (optional)" }],
+
+      ringRef: (el) => { this.ring = el; },
+      pauseOrbit: () => this.setState({ paused: true }),
+      resumeOrbit: () => this.setState({ paused: false }),
+      chipRef0: (el) => { this.chipEls[0] = el; },
+      chipRef1: (el) => { this.chipEls[1] = el; },
+      chipRef2: (el) => { this.chipEls[2] = el; },
+      chipRef3: (el) => { this.chipEls[3] = el; },
+      chipRef4: (el) => { this.chipEls[4] = el; },
+      hoverChip0: () => this.setState({ chip: 0 }),
+      hoverChip1: () => this.setState({ chip: 1 }),
+      hoverChip2: () => this.setState({ chip: 2 }),
+      hoverChip3: () => this.setState({ chip: 3 }),
+      hoverChip4: () => this.setState({ chip: 4 }),
+      activePlatformName: CHIPS[st.chip].name,
+      activePlatformNote: CHIPS[st.chip].note,
+
+      statsRef: (el) => { this.statsEl = el; },
+      stats: STATS.map((s) => ({ label: s.label, display: s.prefix + Math.round(s.target * st.progress) + s.suffix })),
+
+      tabs: TABS.map((label) => ({
+        label: label,
+        select: () => this.setState({ tab: label, hovered: -1 }),
+        bg: label === tab ? "var(--grad-brand)" : "#FFFFFF",
+        color: label === tab ? "#FFFFFF" : "var(--text-secondary-on-light)",
+        border: label === tab ? "transparent" : "rgba(11,34,80,.12)",
+        shadow: label === tab ? "0 8px 22px rgba(11,92,248,.28)" : "none"
+      })),
+      visibleServices: visible,
+
+      showNewYork: this.props.showNewYork !== false,
+      nyFacts: [
+        { value: "NYC", label: "US base — meet us in person" },
+        { value: "Global", label: "Team and clients worldwide" },
+        { value: "US Co.", label: "Contract with a US entity" }
+      ],
+
+      whyItems: WHY,
+      results: RESULTS.map((r) => {
+        const s = spark(r.seed);
+        return { value: r.value, label: r.label, gradId: "spark" + r.seed, fill: "url(#spark" + r.seed + ")", line: s.line, area: s.area };
+      }),
+
+      steps: STEPS.map((p, i) => ({
+        num: p.num, title: p.title, paths: p.paths,
+        select: () => this.setState({ step: i }),
+        dotBg: i === st.step ? "var(--grad-brand)" : "#FFFFFF",
+        dotBorder: i === st.step ? "transparent" : "rgba(11,92,248,.20)",
+        dotColor: i === st.step ? "#FFFFFF" : "var(--brand)",
+        dotShadow: i === st.step ? "0 10px 26px rgba(11,92,248,.35)" : "0 2px 10px rgba(11,34,80,.07)",
+        numColor: i === st.step ? "var(--brand)" : "rgba(11,34,80,.35)",
+        titleColor: i === st.step ? "var(--text-on-light)" : "var(--text-secondary-on-light)"
+      })),
+      processProgress: (st.step / (STEPS.length - 1)) * 88 + "%",
+      activeStepNum: active.num,
+      activeStepTitle: active.title,
+      activeStepDetail: active.detail,
+      activeStepChips: active.chips,
+
+      activeQuote: t.quote,
+      activeAuthor: t.author,
+      activeRole: t.role,
+      activeInitials: t.author.replace(".", "").split(" ").map((w) => w[0]).join(""),
+      fiveStars: [1, 2, 3, 4, 5],
+      dots: TESTIMONIALS.map((_, i) => ({
+        select: () => this.setState({ testi: i }),
+        w: i === st.testi ? "28px" : "9px",
+        bg: i === st.testi ? "var(--brand)" : "rgba(11,34,80,.18)"
+      })),
+
+      assurances: ["No Long-Term Contract", "100% Confidential", "Results-Driven Approach"],
+
+      footerColumns: [
+        { title: "Company", links: ["About Us", "Case Studies", "Blog", "Careers"] },
+        { title: "Services", links: ["Amazon Management", "eBay Management", "Walmart Management", "Shopify Growth", "TikTok Shop Management"] },
+        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] },
+        { title: "Resources", links: ["Blog", "Guides", "Tools", "FAQs"] }
+      ],
+      footerContact: { email: "hello@ecombigbull.com", phone: "+1 (888) 123-4567", hours: "Mon–Fri: 9AM – 6PM EST", location: "New York, NY" }
+    };
+  }
+}
+</script>
+</body>
+</html>

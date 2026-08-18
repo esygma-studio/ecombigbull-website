@@ -1,0 +1,5 @@
+/* Fonts — Sora (display/headings) + Manrope (body/UI).
+   SUBSTITUTION: the source is a mockup only; exact webfonts unknown.
+   Sora is the nearest match to the heavy geometric logo/hero lettering,
+   Manrope to the clean UI body text. Swap in real files if provided. */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap");

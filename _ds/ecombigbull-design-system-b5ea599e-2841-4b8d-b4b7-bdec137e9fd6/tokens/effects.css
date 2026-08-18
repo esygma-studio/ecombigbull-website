@@ -1,0 +1,22 @@
+/* EFFECTS — gradients, motion, blur. The EcomBigBull look leans on subtle
+   navy gradients, a hero brand-glow, and calm fades (no bounce). */
+:root {
+  /* Blue accent gradient (buttons, highlighted stat numbers, "You Grow.") */
+  --grad-brand: linear-gradient(135deg, #1E6BFF 0%, #0B5CF8 55%, #0A3FB0 100%); /* @kind color */
+  /* Deep navy section wash */
+  --grad-navy: linear-gradient(180deg, #080D1A 0%, #05080F 100%); /* @kind color */
+  /* Card surface sheen (top-lit) */
+  --grad-card: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0) 40%); /* @kind color */
+  /* Radial hero glow behind the bull orb */
+  --grad-glow: radial-gradient(closest-side, rgba(11,92,248,0.45), rgba(11,92,248,0) 70%); /* @kind color */
+
+  /* Motion — smooth, professional; no springy overshoot */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* @kind other */
+  --dur-fast: 140ms; /* @kind other */
+  --dur-base: 220ms; /* @kind other */
+  --dur-slow: 400ms; /* @kind other */
+
+  /* Glass blur (nav on scroll, glassy chips) */
+  --blur-glass: blur(14px) saturate(140%); /* @kind other */
+}

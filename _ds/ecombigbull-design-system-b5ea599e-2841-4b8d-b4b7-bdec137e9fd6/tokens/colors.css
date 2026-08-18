@@ -1,0 +1,63 @@
+/* COLORS — EcomBigBull
+   Ground truth: the EcomBigBull site mockup — deep-navy canvas, electric
+   royal-blue brand accent (sampled from the logo wordmark: #025CF8), white text. */
+:root {
+  /* ---- Brand blue (electric royal) ---- */
+  --blue-700: #0A3FB0;
+  --blue-600: #0A4CD8;
+  --blue-500: #0B5CF8; /* PRIMARY brand blue */
+  --blue-400: #3B82F6;
+  --blue-300: #60A5FA;
+  --blue-200: #93C0FD;
+  --blue-100: #DCE9FF;
+
+  /* ---- Navy canvas / surfaces (dark-first brand) ---- */
+  --navy-950: #05080F; /* page background, deepest */
+  --navy-900: #080D1A;
+  --navy-850: #0B1122; /* alt section band */
+  --navy-800: #0F1728; /* card surface */
+  --navy-750: #131C31;
+  --navy-700: #1A2440; /* borders / dividers on dark */
+  --navy-650: #22304F;
+  --navy-600: #2C3A5C;
+
+  /* ---- Neutrals / text ---- */
+  --white: #FFFFFF;
+  --slate-100: #E8EDF7;
+  --slate-300: #B4BFD6; /* secondary text on dark */
+  --slate-400: #8C99B5; /* muted / captions */
+  --slate-500: #64708A; /* tertiary / disabled */
+  --slate-600: #3A465F;
+
+  /* ---- Semantic ---- */
+  --gold: #FBBF24;       /* star ratings */
+  --success: #22C55E;
+  --whatsapp: #25D366;
+  --danger: #EF4444;
+
+  /* ================= SEMANTIC ALIASES ================= */
+  --bg-page: var(--navy-950);
+  --bg-band: var(--navy-850);        /* alternating section */
+  --bg-inverse: var(--white);        /* light "platform strip" band */
+  --surface-card: var(--navy-800);
+  --surface-card-hover: var(--navy-750);
+  --surface-glass: rgba(18, 28, 49, 0.55);
+
+  --brand: var(--blue-500);
+  --brand-hover: var(--blue-600);
+  --brand-active: var(--blue-700);
+  --brand-soft: rgba(11, 92, 248, 0.12); /* icon chip / tint bg */
+
+  --text-primary: var(--white);
+  --text-secondary: var(--slate-300);
+  --text-muted: var(--slate-400);
+  --text-tertiary: var(--slate-500);
+  --text-accent: var(--blue-400);
+  --text-on-brand: var(--white);
+  --text-on-light: #0B1122;          /* text on white band */
+  --text-secondary-on-light: #566073;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-brand: rgba(11, 92, 248, 0.45);
+}

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcomBigBull — Services</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/colors.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/typography.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/radius.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/shadow.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/effects.css">
+<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/styles.css">
+<script src="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/_ds_bundle.js"></script>
+<style>
+  html, body { margin:0; padding:0; background:#05080F; scroll-behavior:smooth; }
+  * { box-sizing:border-box; }
+  a { color:var(--blue-400); text-decoration:none; }
+  a:hover { color:var(--blue-300); }
+  @keyframes ebbGlow { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:.85; transform:scale(1.04); } }
+  @keyframes ebbRise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+</style>
+</helmet>
+
+<div style="background:#05080F; font-family:var(--font-body); color:var(--text-primary); overflow-x:hidden">
+
+  <div style="position:sticky; top:0; zIndex:80">
+    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section data-screen-label="Services Hero" style="position:relative; padding:76px 32px 64px; overflow:hidden">
+    <div style="position:absolute; inset:0; background-image:url('assets/city/nyc-skyline.jpg'); background-size:cover; background-position:center 70%; opacity:.16; filter:saturate(.45)"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg,rgba(5,8,15,.88) 0%,rgba(5,8,15,.8) 45%,#05080F 96%)"></div>
+    <div style="position:absolute; left:62%; top:-10%; width:560px; height:560px; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.26) 0%,rgba(11,92,248,0) 68%); animation:ebbGlow 6s ease-in-out infinite"></div>
+    <div style="position:relative; max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="left" hint-size="auto,16px">Our Services</x-import>
+      <h1 style="font-family:var(--font-display); font-weight:800; font-size:clamp(34px,5.4vw,68px); line-height:1.06; letter-spacing:-.03em; margin:14px 0 18px; max-width:900px; text-wrap:pretty">Everything Your Store Needs.<br>Run by One Team.</h1>
+      <p style="font-size:17px; line-height:1.6; color:var(--text-secondary); max-width:640px; margin:0 0 32px">Sourcing, branding, launch, advertising and day-to-day account management — across Amazon, Walmart, eBay, TikTok Shop and Shopify. A US company based in New York, with a global team and clients worldwide.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; max-width:900px">
+        <a href="#private-label" style="padding:10px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.04); color:#FFFFFF; font-size:13.5px; font-weight:700" style-hover="border-color:var(--brand); background:rgba(11,92,248,.16); color:#FFFFFF">Private Label</a>
+        <a href="#amazon-advertising" style="padding:10px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.04); color:#FFFFFF; font-size:13.5px; font-weight:700" style-hover="border-color:var(--brand); background:rgba(11,92,248,.16); color:#FFFFFF">Amazon Advertising</a>
+        <a href="#marketplaces" style="padding:10px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.04); color:#FFFFFF; font-size:13.5px; font-weight:700" style-hover="border-color:var(--brand); background:rgba(11,92,248,.16); color:#FFFFFF">Marketplace Management</a>
+        <a href="#shopify" style="padding:10px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.04); color:#FFFFFF; font-size:13.5px; font-weight:700" style-hover="border-color:var(--brand); background:rgba(11,92,248,.16); color:#FFFFFF">Shopify &amp; DTC</a>
+        <a href="#foundations" style="padding:10px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.04); color:#FFFFFF; font-size:13.5px; font-weight:700" style-hover="border-color:var(--brand); background:rgba(11,92,248,.16); color:#FFFFFF">Research, Content &amp; Reporting</a>
+      </div>
+    </div>
+  </section>
+
+  <div style="position:relative; background:linear-gradient(180deg,#05080F 0%,#05080F 50%,#FFFFFF 50%,#FFFFFF 100%); padding:0 32px">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.PlatformStrip" theme="light" logo-base="assets/platforms" hint-size="100%,150px"></x-import>
+    </div>
+  </div>
+
+  <!-- ================= 1. PRIVATE LABEL (light) ================= -->
+  <section id="private-label" data-screen-label="Private Label" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:88px 32px 96px">
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:56px; align-items:center">
+      <div>
+        <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="left" hint-size="auto,16px">Private Label</x-import>
+        <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(28px,3.4vw,44px); line-height:1.1; letter-spacing:-.025em; color:var(--text-on-light); margin:14px 0 14px; text-wrap:pretty">From Raw Idea to a Brand on the Shelf.</h2>
+        <p style="font-size:16.5px; line-height:1.65; color:var(--text-secondary-on-light); margin:0 0 24px">We take you the whole way: finding a product worth selling, sourcing and vetting the factory, building a real brand around it, then launching and ranking it on every marketplace that matters. You own the brand — we build it.</p>
+        <div style="display:grid; gap:14px; margin-bottom:26px">
+          <div style="display:flex; gap:12px; align-items:flex-start">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;flex:none;margin-top:3px"><path d="M20 6L9 17l-5-5"></path></svg>
+            <div style="font-size:15.5px; line-height:1.55; color:var(--text-on-light)"><strong>Product &amp; niche research</strong> — demand, margin and competition validated before a dollar is spent.</div>
+          </div>
+          <div style="display:flex; gap:12px; align-items:flex-start">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;flex:none;margin-top:3px"><path d="M20 6L9 17l-5-5"></path></svg>
+            <div style="font-size:15.5px; line-height:1.55; color:var(--text-on-light)"><strong>Sourcing &amp; supplier management</strong> — samples, negotiation, inspections, freight and landed-cost planning.</div>
+          </div>
+          <div style="display:flex; gap:12px; align-items:flex-start">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;flex:none;margin-top:3px"><path d="M20 6L9 17l-5-5"></path></svg>
+            <div style="font-size:15.5px; line-height:1.55; color:var(--text-on-light)"><strong>Branding &amp; packaging</strong> — name, logo, packaging, inserts, trademark filing and Brand Registry.</div>
+          </div>
+          <div style="display:flex; gap:12px; align-items:flex-start">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;flex:none;margin-top:3px"><path d="M20 6L9 17l-5-5"></path></svg>
+            <div style="font-size:15.5px; line-height:1.55; color:var(--text-on-light)"><strong>Launch &amp; ranking plan</strong> — pricing ladder, review velocity, promos and keyword ranking targets.</div>
+          </div>
+          <div style="display:flex; gap:12px; align-items:flex-start">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;flex:none;margin-top:3px"><path d="M20 6L9 17l-5-5"></path></svg>
+            <div style="font-size:15.5px; line-height:1.55; color:var(--text-on-light)"><strong>Multi-channel rollout</strong> — the same brand live on Amazon, Walmart, TikTok Shop and your own Shopify store.</div>
+          </div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px">
+          <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">Sourcing</span>
+          <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">Branding</span>
+          <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">Packaging</span>
+          <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">Trademark &amp; Brand Registry</span>
+          <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">Launch</span>
+          <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">Ranking</span>
+        </div>
+      </div>
+      <div style="position:relative; border-radius:24px; overflow:hidden; box-shadow:0 30px 70px rgba(11,34,80,.18); border:1px solid rgba(11,34,80,.08); height:470px">
+        <img src="assets/services/private-label.jpg" alt="Private label product packaging" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. AMAZON ADVERTISING (dark, feature) ================= -->
+  <section id="amazon-advertising" data-screen-label="Amazon Advertising" style="display:block; position:relative; background:#05080F; padding:96px 32px; overflow:hidden">
+    <div style="position:absolute; left:-8%; top:8%; width:620px; height:620px; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.20) 0%,rgba(11,92,248,0) 70%)"></div>
+    <div style="position:relative; max-width:1200px; margin:0 auto">
+      <div style="display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); gap:56px; align-items:center; margin-bottom:52px">
+        <div>
+          <div style="display:inline-flex; align-items:center; gap:10px; padding:7px 14px 7px 8px; border-radius:999px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); margin-bottom:16px">
+            <span style="width:26px; height:26px; border-radius:999px; background:#FFFFFF; display:flex; align-items:center; justify-content:center"><img src="assets/platforms/amazon.svg" alt="Amazon" style="width:15px; height:15px; object-fit:contain"></span>
+            <span style="font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--blue-400)">Amazon Strategy &amp; Growth</span>
+          </div>
+          <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(28px,3.6vw,46px); line-height:1.08; letter-spacing:-.025em; margin:0 0 14px; text-wrap:pretty">Full-Funnel Amazon Advertising, Run by Specialists.</h2>
+          <p style="font-size:16.5px; line-height:1.65; color:var(--text-secondary); margin:0 0 22px">Keyword research through DSP and Amazon Marketing Cloud — not six disconnected campaign managers, but one advertising engine tied to your ranking, inventory and margin targets.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:22px">
+            <div><div style="font-family:var(--font-display); font-weight:800; font-size:30px; color:var(--blue-400)">4.2x</div><div style="font-size:13px; color:var(--text-muted)">Average ROAS</div></div>
+            <div><div style="font-family:var(--font-display); font-weight:800; font-size:30px; color:var(--blue-400)">18%</div><div style="font-size:13px; color:var(--text-muted)">Target TACOS</div></div>
+            <div><div style="font-family:var(--font-display); font-weight:800; font-size:30px; color:var(--blue-400)">Weekly</div><div style="font-size:13px; color:var(--text-muted)">Optimization cadence</div></div>
+          </div>
+        </div>
+        <div style="position:relative; border-radius:24px; overflow:hidden; border:1px solid rgba(11,92,248,.32); box-shadow:0 30px 80px rgba(0,0,0,.6); height:400px">
+          <img src="assets/services/amazon-ads.jpg" alt="Amazon advertising dashboards" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover">
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px">
+        <div style="background:var(--navy-800); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px" style-hover="border-color:rgba(11,92,248,.55); transform:translateY(-3px); box-shadow:0 18px 44px rgba(11,92,248,.18)">
+          <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.12); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px"><path d="M11 19a8 8 0 100-16 8 8 0 000 16z"></path><path d="M21 21l-4.35-4.35"></path></svg>
+          </div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:18px; margin-bottom:8px">Keyword Research</div>
+          <p style="font-size:14.5px; line-height:1.6; color:var(--text-secondary); margin:0">Search-term mining, competitor gap analysis and match-type mapping — plus the negative-keyword architecture that stops wasted spend.</p>
+        </div>
+        <div style="background:var(--navy-800); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px" style-hover="border-color:rgba(11,92,248,.55); transform:translateY(-3px); box-shadow:0 18px 44px rgba(11,92,248,.18)">
+          <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.12); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px"><path d="M22 7l-8.5 8.5-5-5L2 17"></path><path d="M16 7h6v6"></path></svg>
+          </div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:18px; margin-bottom:8px">Sponsored Products (SP)</div>
+          <p style="font-size:14.5px; line-height:1.6; color:var(--text-secondary); margin:0">Exact, phrase and auto structures with placement-level bid rules and ASIN-level TACOS targets, rebuilt as ranking shifts.</p>
+        </div>
+        <div style="background:var(--navy-800); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px" style-hover="border-color:rgba(11,92,248,.55); transform:translateY(-3px); box-shadow:0 18px 44px rgba(11,92,248,.18)">
+          <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.12); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px"><path d="M3 11l18-5v12L3 14v-3z"></path><path d="M11.6 16.8a3 3 0 11-5.8-1.6"></path></svg>
+          </div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:18px; margin-bottom:8px">Sponsored Brands &amp; Display</div>
+          <p style="font-size:14.5px; line-height:1.6; color:var(--text-secondary); margin:0">Headline and video placements, remarketing to views and carts, and competitor conquesting that defends your listings.</p>
+        </div>
+        <div style="background:var(--navy-800); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px" style-hover="border-color:rgba(11,92,248,.55); transform:translateY(-3px); box-shadow:0 18px 44px rgba(11,92,248,.18)">
+          <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.12); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z"></path><path d="M3.6 9h16.8"></path><path d="M3.6 15h16.8"></path><path d="M12 3a15 15 0 010 18"></path><path d="M12 3a15 15 0 000 18"></path></svg>
+          </div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:18px; margin-bottom:8px">Amazon DSP</div>
+          <p style="font-size:14.5px; line-height:1.6; color:var(--text-secondary); margin:0">Programmatic demand beyond search — audience retargeting, in-market and lookalike segments, plus streaming TV for new-to-brand reach.</p>
+        </div>
+        <div style="background:var(--navy-800); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px" style-hover="border-color:rgba(11,92,248,.55); transform:translateY(-3px); box-shadow:0 18px 44px rgba(11,92,248,.18)">
+          <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.12); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px"><path d="M3 5a9 3 0 1018 0 9 3 0 10-18 0"></path><path d="M3 5v14a9 3 0 0018 0V5"></path><path d="M3 12a9 3 0 0018 0"></path></svg>
+          </div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:18px; margin-bottom:8px">Amazon Marketing Cloud</div>
+          <p style="font-size:14.5px; line-height:1.6; color:var(--text-secondary); margin:0">Clean-room analysis of the real path to purchase: DSP-plus-search overlap, new-to-brand contribution and custom audiences built from it.</p>
+        </div>
+        <div style="background:var(--navy-800); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:24px" style-hover="border-color:rgba(11,92,248,.55); transform:translateY(-3px); box-shadow:0 18px 44px rgba(11,92,248,.18)">
+          <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.12); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:16px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px"><path d="M8 6h13"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M3 6h.01"></path><path d="M3 12h.01"></path><path d="M3 18h.01"></path></svg>
+          </div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:18px; margin-bottom:8px">Multi-Campaign Management</div>
+          <p style="font-size:14.5px; line-height:1.6; color:var(--text-secondary); margin:0">Portfolios, budget pacing and dayparting across dozens of campaigns — with a weekly optimization cadence and one clear report.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:24px; border-radius:24px; border:1px solid rgba(11,92,248,.35); background:linear-gradient(120deg,rgba(11,92,248,.16) 0%,rgba(11,92,248,.05) 60%); padding:30px 32px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:28px; align-items:center">
+        <div>
+          <div style="font-family:var(--font-display); font-weight:800; font-size:21px; margin-bottom:8px">It all reports into one Amazon growth plan.</div>
+          <p style="font-size:15px; line-height:1.6; color:var(--text-secondary); margin:0">A quarterly roadmap with ROAS and TACOS targets, a launch and deals calendar, inventory-aware spend, and share-of-voice tracking against your top three competitors.</p>
+        </div>
+        <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="primary" size="lg" on-click="{{ openModal }}" hint-size="auto,52px">Get an Ad Account Audit</x-import>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. MARKETPLACE MANAGEMENT (light) ================= -->
+  <section id="marketplaces" data-screen-label="Marketplace Management" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:88px 32px 96px">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Marketplace Management</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(28px,3.4vw,44px); line-height:1.1; letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 10px">Your Accounts, Run Day to Day.</h2>
+      <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 auto 52px; max-width:620px">One team on catalog, inventory, ads and account health — on every marketplace you sell.</p>
+
+      <div style="display:grid; gap:28px">
+        <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08); display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)">
+          <div style="position:relative; min-height:290px"><img src="assets/services/amazon-mgmt.jpg" alt="Amazon fulfillment operations" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+          <div style="padding:34px 36px">
+            <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
+              <span style="width:30px; height:30px; border-radius:999px; background:#F4F7FE; border:1px solid rgba(11,34,80,.08); display:flex; align-items:center; justify-content:center"><img src="assets/platforms/amazon.svg" alt="Amazon" style="width:17px; height:17px; object-fit:contain"></span>
+              <span style="font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--brand)">Amazon Account Management</span>
+            </div>
+            <h3 style="font-family:var(--font-display); font-weight:800; font-size:25px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">FBA, FBM and everything behind the Buy Box.</h3>
+            <p style="font-size:15.5px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 16px">We hold the account: shipments and restock forecasting, catalog and variation fixes, suppressed listings, IP complaints and Seller Support cases — so growth isn't undone by operations.</p>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px 22px">
+              <div style="font-size:14.5px; color:var(--text-on-light)">· FBA &amp; FBM operations, restock planning</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Listing SEO, flat files, variations</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Account health &amp; case management</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· A+ Content, Storefront, Vine, deals</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08); display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)">
+          <div style="padding:34px 36px">
+            <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
+              <span style="width:30px; height:30px; border-radius:999px; background:#F4F7FE; border:1px solid rgba(11,34,80,.08); display:flex; align-items:center; justify-content:center"><img src="assets/platforms/walmart.svg" alt="Walmart" style="width:17px; height:17px; object-fit:contain"></span>
+              <span style="font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--brand)">Walmart Marketplace</span>
+            </div>
+            <h3 style="font-family:var(--font-display); font-weight:800; font-size:25px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">The channel with the least competition — done right.</h3>
+            <p style="font-size:15.5px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 16px">Onboarding through WFS, listing quality score work, Walmart Connect campaigns and repricing strategy to win and hold the buy box.</p>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px 22px">
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Seller approval &amp; WFS setup</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Listing quality score optimization</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Walmart Connect ads</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Repricing &amp; item health</div>
+            </div>
+          </div>
+          <div style="position:relative; min-height:290px"><img src="assets/services/walmart.jpg" alt="Walmart distribution center" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:28px">
+          <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08)">
+            <div style="position:relative; height:220px"><img src="assets/services/ebay.jpg" alt="eBay seller workspace" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+            <div style="padding:28px 30px 32px">
+              <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
+                <span style="width:30px; height:30px; border-radius:999px; background:#F4F7FE; border:1px solid rgba(11,34,80,.08); display:flex; align-items:center; justify-content:center"><img src="assets/platforms/ebay.svg" alt="eBay" style="width:17px; height:17px; object-fit:contain"></span>
+                <span style="font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--brand)">eBay Management</span>
+              </div>
+              <h3 style="font-family:var(--font-display); font-weight:800; font-size:23px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">Volume selling with margin intact.</h3>
+              <p style="font-size:15px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 14px">Store and category setup, titles and item specifics rebuilt for Cassini, Promoted Listings, and offers to watchers that clear aging stock.</p>
+              <div style="display:grid; gap:8px">
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Store build &amp; category strategy</div>
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Title &amp; item-specifics optimization</div>
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Promoted Listings &amp; markdowns</div>
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Seller standards &amp; returns handling</div>
+              </div>
+            </div>
+          </div>
+          <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08)">
+            <div style="position:relative; height:220px"><img src="assets/services/tiktok.jpg" alt="TikTok Shop creator filming" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+            <div style="padding:28px 30px 32px">
+              <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px">
+                <span style="width:30px; height:30px; border-radius:999px; background:#F4F7FE; border:1px solid rgba(11,34,80,.08); display:flex; align-items:center; justify-content:center"><img src="assets/platforms/tiktok.svg" alt="TikTok Shop" style="width:17px; height:17px; object-fit:contain"></span>
+                <span style="font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--brand)">TikTok Shop</span>
+              </div>
+              <h3 style="font-family:var(--font-display); font-weight:800; font-size:23px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">Content is the ad. We run both.</h3>
+              <p style="font-size:15px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 14px">Shop and catalog setup, an affiliate program that recruits creators weekly, Spark Ads scaling on winners, and a live-selling calendar.</p>
+              <div style="display:grid; gap:8px">
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Shop setup &amp; catalog sync</div>
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Creator &amp; affiliate recruiting</div>
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Spark Ads &amp; GMV scaling</div>
+                <div style="font-size:14.5px; color:var(--text-on-light)">· Live sessions &amp; short-form content</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. SHOPIFY & DTC (dark) ================= -->
+  <section id="shopify" data-screen-label="Shopify and DTC" style="position:relative; background:#05080F; padding:96px 32px; overflow:hidden">
+    <div style="position:absolute; right:-6%; top:14%; width:560px; height:560px; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.18) 0%,rgba(11,92,248,0) 70%)"></div>
+    <div style="position:relative; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:56px; align-items:center">
+      <div style="position:relative; border-radius:24px; overflow:hidden; border:1px solid rgba(11,92,248,.3); box-shadow:0 30px 80px rgba(0,0,0,.6); height:440px">
+        <img src="assets/services/shopify.jpg" alt="Shopify storefront on a laptop" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover">
+      </div>
+      <div>
+        <div style="display:inline-flex; align-items:center; gap:10px; padding:7px 14px 7px 8px; border-radius:999px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); margin-bottom:16px">
+          <span style="width:26px; height:26px; border-radius:999px; background:#FFFFFF; display:flex; align-items:center; justify-content:center"><img src="assets/platforms/shopify.svg" alt="Shopify" style="width:15px; height:15px; object-fit:contain"></span>
+          <span style="font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--blue-400)">Shopify &amp; DTC Growth</span>
+        </div>
+        <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(28px,3.4vw,44px); line-height:1.1; letter-spacing:-.025em; margin:0 0 14px; text-wrap:pretty">Own the Customer, Not Just the Listing.</h2>
+        <p style="font-size:16.5px; line-height:1.65; color:var(--text-secondary); margin:0 0 24px">Marketplaces give you volume; your own store gives you margin and data. We build the site, then run the traffic and retention that make it profitable.</p>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px 26px">
+          <div><div style="font-weight:800; font-size:15.5px; margin-bottom:4px">Store build &amp; CRO</div><div style="font-size:14.5px; line-height:1.55; color:var(--text-secondary)">Theme development, PDP structure, checkout and speed work — tested, not guessed.</div></div>
+          <div><div style="font-weight:800; font-size:15.5px; margin-bottom:4px">Paid acquisition</div><div style="font-size:14.5px; line-height:1.55; color:var(--text-secondary)">Meta, Google and TikTok campaigns with creative testing and blended-CAC targets.</div></div>
+          <div><div style="font-weight:800; font-size:15.5px; margin-bottom:4px">Email &amp; SMS retention</div><div style="font-size:14.5px; line-height:1.55; color:var(--text-secondary)">Klaviyo flows, segmentation and campaign calendar to grow repeat revenue.</div></div>
+          <div><div style="font-weight:800; font-size:15.5px; margin-bottom:4px">Offers &amp; subscriptions</div><div style="font-size:14.5px; line-height:1.55; color:var(--text-secondary)">Bundles, upsells and subscription programs that lift AOV and LTV.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. FOUNDATIONS (light) ================= -->
+  <section id="foundations" data-screen-label="Foundations" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:88px 32px 96px">
+    <div style="max-width:1200px; margin:0 auto">
+      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Across Every Channel</x-import>
+      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(28px,3.4vw,44px); line-height:1.1; letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 10px">Research, Content and Reporting.</h2>
+      <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 auto 46px; max-width:620px">The three services every channel above depends on — included in retainers, available on their own.</p>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px">
+        <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08)">
+          <div style="position:relative; height:190px"><img src="assets/services/research.jpg" alt="Product research desk" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+          <div style="padding:26px 28px 30px">
+            <h3 style="font-family:var(--font-display); font-weight:800; font-size:21px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">Product Research &amp; Validation</h3>
+            <p style="font-size:15px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 14px">Category and keyword demand data, competitor teardown, review-gap analysis and a landed-cost model before you commit to a purchase order.</p>
+            <div style="display:grid; gap:8px">
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Demand &amp; seasonality analysis</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Competitor &amp; review gaps</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Margin &amp; landed-cost model</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08)">
+          <div style="position:relative; height:190px"><img src="assets/services/content.jpg" alt="Product photography studio" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+          <div style="padding:26px 28px 30px">
+            <h3 style="font-family:var(--font-display); font-weight:800; font-size:21px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">Listings, Creative &amp; Content</h3>
+            <p style="font-size:15px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 14px">Copy that ranks and images that convert: keyword-mapped titles and bullets, infographic image stacks, A+ Content, brand stores and short-form video.</p>
+            <div style="display:grid; gap:8px">
+              <div style="font-size:14.5px; color:var(--text-on-light)">· SEO copy &amp; keyword mapping</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Photography, video &amp; infographics</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· A+ Content &amp; storefronts</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; overflow:hidden; box-shadow:0 18px 44px rgba(11,34,80,.08)">
+          <div style="position:relative; height:190px"><img src="assets/services/reporting.jpg" alt="Analytics reporting dashboard" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"></div>
+          <div style="padding:26px 28px 30px">
+            <h3 style="font-family:var(--font-display); font-weight:800; font-size:21px; letter-spacing:-.02em; color:var(--text-on-light); margin:0 0 10px">Audits, Reporting &amp; Analytics</h3>
+            <p style="font-size:15px; line-height:1.6; color:var(--text-secondary-on-light); margin:0 0 14px">A full account audit to start, then weekly dashboards and a monthly review: profit by SKU, ad efficiency, inventory risk and next quarter's plan.</p>
+            <div style="display:grid; gap:8px">
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Account &amp; ad audit</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Profit-by-SKU reporting</div>
+              <div style="font-size:14.5px; color:var(--text-on-light)">· Monthly strategy review</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA (dark) ================= -->
+  <section style="background:var(--navy-950); padding:88px 32px">
+    <div style="max-width:1200px; margin:0 auto; position:relative; overflow:hidden; border-radius:24px; border:1px solid rgba(11,92,248,.4); background:linear-gradient(120deg,#0A2B7A 0%,#0B5CF8 55%,#0A3FB0 100%); padding:52px 56px; display:grid; grid-template-columns:minmax(0,1.2fr) auto; gap:40px; align-items:center; box-shadow:0 30px 80px rgba(11,92,248,.28)">
+      <div style="position:absolute; right:-40px; bottom:-30px; width:340px; opacity:.16"><img src="assets/bull-mark.png" alt="" style="width:100%"></div>
+      <div style="position:relative">
+        <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(25px,3.1vw,38px); line-height:1.18; letter-spacing:-.025em; margin:0 0 12px">Not Sure Which Services<br>You Actually Need?</h2>
+        <p style="font-size:16px; color:rgba(255,255,255,.86); margin:0 0 24px">Send us your account. We'll come back with the three moves worth making first.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:22px">
+          <sc-for list="{{ assurances }}" as="a" hint-placeholder-count="3">
+            <div style="display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; color:rgba(255,255,255,.92)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M20 6L9 17l-5-5"></path></svg>{{ a }}
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="position:relative">
+        <button onClick="{{ openModal }}" style="padding:18px 34px; border-radius:999px; border:none; background:#FFFFFF; color:#0A3FB0; font-family:var(--font-body); font-size:16px; font-weight:800; cursor:pointer; box-shadow:0 14px 40px rgba(0,0,0,.28); white-space:nowrap">Book Free Strategy Call</button>
+      </div>
+    </div>
+  </section>
+
+  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
+
+  <!-- ================= BOOKING MODAL ================= -->
+  <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeModal }}" style="position:fixed; inset:0; z-index:200; background:rgba(3,6,12,.78); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; padding:24px">
+      <div onClick="{{ stop }}" style="width:100%; max-width:520px; background:var(--navy-800); border:1px solid rgba(11,92,248,.35); border-radius:24px; padding:34px; box-shadow:0 40px 100px rgba(0,0,0,.7); animation:ebbRise 260ms var(--ease-out)">
+        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; padding:20px 0">
+            <div style="width:62px; height:62px; border-radius:999px; background:rgba(11,92,248,.14); display:flex; align-items:center; justify-content:center; margin:0 auto 18px; color:var(--brand)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px"><path d="M20 6L9 17l-5-5"></path></svg>
+            </div>
+            <div style="font-family:var(--font-display); font-weight:800; font-size:24px; margin-bottom:8px">You're on the calendar.</div>
+            <p style="font-size:15px; color:var(--text-secondary); margin:0 0 22px">Our team will reach out within one business day.</p>
+            <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="secondary" on-click="{{ closeModal }}" hint-size="auto,44px">Close</x-import>
+          </div>
+        </sc-if>
+        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:22px">
+              <div>
+                <div style="font-family:var(--font-display); font-weight:800; font-size:24px; letter-spacing:-.02em">Book a Free Strategy Call</div>
+                <div style="font-size:14px; color:var(--text-muted); margin-top:6px">30 minutes. No pitch deck. Just your numbers.</div>
+              </div>
+              <button onClick="{{ closeModal }}" style="background:transparent; border:none; color:var(--text-muted); cursor:pointer; padding:4px">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:20px;height:20px"><path d="M18 6L6 18"></path><path d="M6 6l12 12"></path></svg>
+              </button>
+            </div>
+            <div style="display:grid; gap:12px; margin-bottom:20px">
+              <sc-for list="{{ fields }}" as="f" hint-placeholder-count="4">
+                <input placeholder="{{ f.placeholder }}" style="width:100%; padding:14px 16px; border-radius:12px; background:var(--navy-900); border:1px solid var(--border); color:#FFFFFF; font-family:var(--font-body); font-size:15px; outline:none">
+              </sc-for>
+            </div>
+            <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="primary" size="lg" full-width="{{ true }}" on-click="{{ submit }}" hint-size="100%,52px">Request My Call</x-import>
+            <div style="text-align:center; font-size:12.5px; color:var(--text-tertiary); margin-top:14px">No long-term contract · 100% confidential</div>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <button onClick="{{ openModal }}" title="Chat on WhatsApp" style="position:fixed; right:24px; bottom:24px; z-index:150; width:56px; height:56px; border-radius:999px; border:none; background:var(--whatsapp); cursor:pointer; box-shadow:0 12px 34px rgba(37,211,102,.4); display:flex; align-items:center; justify-content:center">
+    <svg viewBox="0 0 24 24" fill="#FFFFFF" style="width:28px;height:28px"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"></path></svg>
+  </button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { scrolled: false, modal: false, submitted: false };
+
+  componentDidMount() {
+    this.onScroll = () => {
+      const s = window.scrollY > 24;
+      if (s !== this.state.scrolled) this.setState({ scrolled: s });
+    };
+    window.addEventListener("scroll", this.onScroll, { passive: true });
+  }
+  componentWillUnmount() { window.removeEventListener("scroll", this.onScroll); }
+
+  jump(id) {
+    const el = document.getElementById(id);
+    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: "smooth" });
+  }
+
+  renderVals() {
+    const st = this.state;
+    return {
+      navLinks: ["Home", "Services"],
+      activeNav: 1,
+      scrolled: st.scrolled,
+      onNav: (i, l) => {
+        if (l === "Home") window.location.href = "index.html";
+        else window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+      openModal: () => this.setState({ modal: true, submitted: false }),
+      closeModal: () => this.setState({ modal: false }),
+      stop: (e) => e.stopPropagation(),
+      submit: () => this.setState({ submitted: true }),
+      modalOpen: st.modal,
+      submitted: st.submitted,
+      notSubmitted: !st.submitted,
+      fields: [
+        { placeholder: "Your name" },
+        { placeholder: "Work email" },
+        { placeholder: "Store or brand URL" },
+        { placeholder: "What do you need help with?" }
+      ],
+      assurances: ["No Long-Term Contract", "100% Confidential", "Results-Driven Approach"],
+      footerColumns: [
+        { title: "Company", links: ["About Us", "Case Studies", "Blog", "Careers"] },
+        { title: "Services", links: ["Private Label Launch", "Amazon Advertising", "Walmart Management", "eBay Management", "Shopify Growth"] },
+        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] },
+        { title: "Resources", links: ["Blog", "Guides", "Tools", "FAQs"] }
+      ],
+      footerContact: { email: "hello@ecombigbull.com", phone: "+1 (888) 123-4567", hours: "Mon–Fri: 9AM – 6PM EST", location: "New York, NY" }
+    };
+  }
+}
+</script>
+</body>
+</html>
