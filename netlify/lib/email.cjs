@@ -1,5 +1,5 @@
 // Builds the branded lead email. Table layout and inline styles only: Gmail and Outlook ignore modern CSS.
-const SITE = 'https://ecombigbull-website.vercel.app';
+const SITE = process.env.URL || 'https://ecombigbull.com';
 
 // Every field the forms may send. Anything not listed here is dropped.
 const SECTIONS = [

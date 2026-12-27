@@ -1,0 +1,17 @@
+# Plain HTML site: the "build" only copies the public files, so source and config are never published.
+[build]
+  command = "rm -rf dist && mkdir dist && cp -R index.html services.html css js assets _ds dist/"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
