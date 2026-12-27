@@ -1,745 +1,323 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EcomBigBull</title>
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
-<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/fonts.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcomBigBull | Amazon, TikTok Shop and Shopify Growth Partner</title>
+<meta name="description" content="New York based eCommerce agency. We launch, manage and scale brands on Amazon, TikTok Shop, Shopify, Walmart and eBay. Book a free strategy call.">
+<link rel="canonical" href="https://ecombigbull-website.vercel.app/">
+<meta name="theme-color" content="#05080F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EcomBigBull">
+<meta property="og:title" content="EcomBigBull | Amazon, TikTok Shop and Shopify Growth Partner">
+<meta property="og:description" content="New York based eCommerce agency. We launch, manage and scale brands on Amazon, TikTok Shop, Shopify, Walmart and eBay. Book a free strategy call.">
+<meta property="og:url" content="https://ecombigbull-website.vercel.app/">
+<meta property="og:image" content="https://ecombigbull-website.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Sora:wght@600..800&display=swap">
 <link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/colors.css">
 <link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/typography.css">
-<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/spacing.css">
-<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/radius.css">
-<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/shadow.css">
 <link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/tokens/effects.css">
-<link rel="stylesheet" href="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/styles.css">
-<script src="_ds/ecombigbull-design-system-b5ea599e-2841-4b8d-b4b7-bdec137e9fd6/_ds_bundle.js"></script>
-<style>
-  html, body { margin:0; padding:0; background:#05080F; }
-  * { box-sizing:border-box; }
-  a { color:var(--blue-400); text-decoration:none; }
-  a:hover { color:var(--blue-300); }
-  @keyframes ebbGlow { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:.85; transform:scale(1.04); } }
-  @keyframes ebbRise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
-  @keyframes ebbLineFlow { 0% { background-position:0% 0; } 100% { background-position:200% 0; } }
-  @keyframes ebbStepPulse { 0%,100% { box-shadow:0 0 0 3px var(--brand), 0 0 16px 4px rgba(11,92,248,.55); } 50% { box-shadow:0 0 0 3px var(--brand), 0 0 26px 8px rgba(11,92,248,.75); } }
-  @keyframes ebbStepInA { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
-  @keyframes ebbStepInB { from { opacity:0; transform:translateY(-12px); } to { opacity:1; transform:translateY(0); } }
-
-  .ebb-nav a:hover { color: var(--brand) !important; }
-  .ebb-nav img { height: 92px !important; width: auto; }
-  .ebb-footer img { height: 60px !important; width: auto; }
-
-  .ebb-step:not(.is-active):hover .ebb-step-dot { border-color:var(--brand); background:rgba(11,92,248,.14); box-shadow:0 8px 22px rgba(11,92,248,.24); transform:scale(1.08); }
-  .ebb-step:not(.is-active):hover .ebb-step-title,
-  .ebb-step:not(.is-active):hover .ebb-step-num { color:var(--brand); }
-
-  .ebb-why-card { transition:transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out), border-color 240ms var(--ease-out), background 240ms var(--ease-out); }
-  .ebb-why-card:hover { transform:translateY(-6px); box-shadow:0 20px 46px rgba(11,92,248,.22); border-color:var(--brand); background:linear-gradient(160deg, rgba(11,92,248,.14) 0%, rgba(11,92,248,.04) 100%); }
-  .ebb-why-card:hover .ebb-why-icon { background:var(--brand); color:#FFFFFF; box-shadow:0 8px 20px rgba(11,92,248,.35); }
-
-  @media (prefers-reduced-motion: reduce) {
-    * { animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
-  }
-</style>
-</helmet>
-
-<div style="background:#05080F; font-family:var(--font-body); color:var(--text-primary); overflow-x:hidden">
-
-  <div style="position:sticky; top:0; zIndex:80">
-    <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Navbar" class="ebb-nav" logo-src="assets/logo.png" links="{{ navLinks }}" active-index="{{ activeNav }}" scrolled="{{ scrolled }}" on-cta="{{ openModal }}" on-select="{{ onNav }}" hint-size="100%,68px" style="max-width:1280px; margin:0 auto"></x-import>
+<link rel="stylesheet" href="css/site.css?v=2">
+<link rel="preload" as="image" href="assets/bull.webp" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"EcomBigBull","url":"https://ecombigbull-website.vercel.app","logo":"https://ecombigbull-website.vercel.app/assets/email-logo.png","image":"https://ecombigbull-website.vercel.app/assets/og.png","telephone":"+1-929-269-5144","email":"ecombigbull192@gmail.com","address":{"@type":"PostalAddress","addressLocality":"New York","addressRegion":"NY","addressCountry":"US"},"areaServed":"Worldwide","slogan":"We Build. We Manage. You Grow."}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="EcomBigBull home"><img src="assets/logo-nav.webp" alt="EcomBigBull" width="720" height="165"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#results">Results</a>
+      <a href="#how-we-work">How We Work</a>
+      <a href="services.html">All Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="top-tel" href="tel:+19292695144">+1 (929) 269-5144</a>
+    <button class="btn btn-p" type="button" data-book>Book a Free Call</button>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
   </div>
-
-  <!-- ================= HERO ================= -->
-  <section data-screen-label="Hero" style="position:relative; padding:64px 32px 0; overflow:hidden">
-    <div style="position:absolute; inset:0; background-image:url('assets/city/nyc-skyline.jpg'); background-size:cover; background-position:center 65%; opacity:.20; filter:saturate(.5)"></div>
-    <div style="position:absolute; inset:0; background:linear-gradient(180deg,rgba(5,8,15,.86) 0%,rgba(5,8,15,.72) 40%,#05080F 92%)"></div>
-    <div style="position:absolute; left:58%; top:12%; width:640px; height:640px; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.30) 0%,rgba(11,92,248,0) 68%); animation:ebbGlow 6s ease-in-out infinite"></div>
-
-    <div style="position:relative; max-width:1200px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:48px; align-items:center; min-height:600px">
-      <div>
-        <div style="display:inline-flex; align-items:center; gap:10px; padding:7px 16px 7px 12px; border-radius:999px; background:rgba(11,92,248,.12); border:1px solid rgba(11,92,248,.45); margin-bottom:26px">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><path d="M12 13a3 3 0 100-6 3 3 0 000 6z"></path></svg>
-          <span style="font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#9EC1FF">New York Based · Serving Clients Worldwide</span>
-        </div>
-
-        <h1 style="font-family:var(--font-display); font-weight:800; font-size:clamp(40px,5.2vw,74px); line-height:1.04; letter-spacing:-.03em; margin:0 0 22px">
-          We Build.<br>We Manage.<br><span style="color:var(--brand)">You Grow.</span>
-        </h1>
-
-        <p style="font-size:17px; line-height:1.65; color:var(--text-secondary); max-width:520px; margin:0 0 32px">
-          A US-based eCommerce growth partner. We help brands launch, scale and manage profitable stores across Amazon, eBay, Walmart, TikTok Shop and Shopify — with data-driven strategy and proven results.
-        </p>
-
-        <div style="display:flex; gap:14px; flex-wrap:wrap; margin-bottom:36px">
-          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="primary" size="lg" on-click="{{ openModal }}" hint-size="auto,52px">Book a Free Strategy Call</x-import>
-          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="secondary" size="lg" on-click="{{ goServices }}" hint-size="auto,52px">Explore Services</x-import>
-        </div>
-
-        <div style="display:flex; align-items:center; gap:14px">
-          <div style="display:flex">
-            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;background:linear-gradient(140deg,#1A2440,#0F1728);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#9EC1FF">JD</div>
-            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;background:linear-gradient(140deg,#1A2440,#0F1728);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#9EC1FF;margin-left:-12px">SK</div>
-            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;background:linear-gradient(140deg,#1A2440,#0F1728);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#9EC1FF;margin-left:-12px">MR</div>
-            <div style="width:38px;height:38px;border-radius:999px;border:2px solid #05080F;margin-left:-12px;background:var(--grad-brand);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800">120+</div>
-          </div>
-          <div style="font-size:13px; line-height:1.4; color:var(--text-muted)">Trusted by 120+<br>eCommerce brands worldwide</div>
-        </div>
-      </div>
-
-      <!-- Orbit -->
-      <div style="display:flex; justify-content:center">
-        <div onMouseEnter="{{ pauseOrbit }}" onMouseLeave="{{ resumeOrbit }}" style="position:relative; width:min(440px,100%); aspect-ratio:1; flex-shrink:0">
-          <div style="position:absolute; inset:11.8%; border-radius:999px; border:1px solid rgba(11,92,248,.28); background:radial-gradient(circle,rgba(11,92,248,.16) 0%,rgba(11,92,248,0) 70%)"></div>
-          <div style="position:absolute; inset:21.8%; border-radius:999px; border:1px dashed rgba(96,165,250,.18)"></div>
-          <div style="position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:52.3%; aspect-ratio:1; display:flex; align-items:center; justify-content:center">
-            <div style="position:absolute; inset:0; border-radius:999px; background:radial-gradient(circle,rgba(11,92,248,.38) 0%,rgba(11,92,248,0) 70%)"></div>
-            <img src="assets/bull-mark.png" alt="EcomBigBull" style="position:relative; width:91%; height:auto; filter:drop-shadow(0 12px 40px rgba(11,92,248,.55))">
-          </div>
-
-          <div ref="{{ ringRef }}" style="position:absolute; inset:0">
-            <div style="position:absolute; left:41.36%; top:1.59%; width:17.27%; aspect-ratio:1">
-              <div ref="{{ chipRef0 }}" onMouseEnter="{{ hoverChip0 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
-                <img src="assets/platforms/amazon.svg" alt="Amazon" style="width:52%; height:52%; object-fit:contain">
-              </div>
-            </div>
-            <div style="position:absolute; left:79.09%; top:29.09%; width:17.27%; aspect-ratio:1">
-              <div ref="{{ chipRef1 }}" onMouseEnter="{{ hoverChip1 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
-                <img src="assets/platforms/walmart.svg" alt="Walmart" style="width:52%; height:52%; object-fit:contain">
-              </div>
-            </div>
-            <div style="position:absolute; left:64.77%; top:73.64%; width:17.27%; aspect-ratio:1">
-              <div ref="{{ chipRef2 }}" onMouseEnter="{{ hoverChip2 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
-                <img src="assets/platforms/shopify.svg" alt="Shopify" style="width:52%; height:52%; object-fit:contain">
-              </div>
-            </div>
-            <div style="position:absolute; left:17.95%; top:73.64%; width:17.27%; aspect-ratio:1">
-              <div ref="{{ chipRef3 }}" onMouseEnter="{{ hoverChip3 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
-                <img src="assets/platforms/tiktok.svg" alt="TikTok Shop" style="width:52%; height:52%; object-fit:contain">
-              </div>
-            </div>
-            <div style="position:absolute; left:3.64%; top:29.09%; width:17.27%; aspect-ratio:1">
-              <div ref="{{ chipRef4 }}" onMouseEnter="{{ hoverChip4 }}" style="width:100%; height:100%; border-radius:999px; background:#FFFFFF; box-shadow:0 10px 30px rgba(0,0,0,.45), 0 0 0 4px rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; cursor:pointer">
-                <img src="assets/platforms/ebay.svg" alt="eBay" style="width:52%; height:52%; object-fit:contain">
-              </div>
-            </div>
-          </div>
-
-          <div style="position:absolute; left:50%; bottom:-6px; transform:translateX(-50%); padding:9px 18px; border-radius:999px; background:rgba(15,23,40,.9); border:1px solid rgba(11,92,248,.4); backdrop-filter:blur(14px); white-space:nowrap">
-            <span style="font-size:13px; font-weight:700; color:#FFFFFF">{{ activePlatformName }}</span>
-            <span style="font-size:13px; color:var(--text-muted)"> · {{ activePlatformNote }}</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Stat row -->
-    <div ref="{{ statsRef }}" style="position:relative; max-width:1200px; margin:56px auto 0; display:grid; grid-template-columns:repeat(4,1fr); gap:20px; padding-bottom:76px">
-      <sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
-        <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.StatCard" value="{{ s.display }}" label="{{ s.label }}" hint-size="100%,104px"></x-import>
-      </sc-for>
-    </div>
-  </section>
-
-  <!-- ================= PLATFORM STRIP (white band) ================= -->
-  <div id="platforms" style="position:relative; background:linear-gradient(180deg,#05080F 0%,#05080F 50%,#FFFFFF 50%,#FFFFFF 100%); padding:0 32px">
-    <div style="max-width:1200px; margin:0 auto">
-      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.PlatformStrip" theme="light" logo-base="assets/platforms" hint-size="100%,150px"></x-import>
-    </div>
+</header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <div class="menu-top"><img src="assets/logo-nav.webp" alt="EcomBigBull" width="720" height="165" loading="lazy"><button class="burger menu-x" type="button" aria-label="Close menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg></button></div>
+  <nav aria-label="Mobile">
+      <a href="#services">Services</a>
+      <a href="#results">Results</a>
+      <a href="#how-we-work">How We Work</a>
+      <a href="services.html">All Services</a>
+      <a href="#contact">Contact</a>
+  </nav>
+  <div class="menu-cta">
+    <button class="btn btn-p" type="button" data-book>Book a Free Strategy Call</button>
+    <a class="btn btn-wa" href="https://wa.me/19292695144?text=Hi%20EcomBigBull%2C%20I'd%20like%20to%20talk%20about%20my%20store." target="_blank" rel="noopener"><svg class="wag" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"/></svg> WhatsApp</a>
+    <a class="btn btn-g" href="tel:+19292695144"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg> Call</a>
   </div>
-
-  <!-- ================= SERVICES (light) ================= -->
-  <section id="services" data-screen-label="Services" style="background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:88px 32px 96px">
-    <div style="{{ servicesWrapStyle }}">
-      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Our Services</x-import>
-      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(30px,3.5vw,46px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 8px">End-to-End eCommerce Solutions</h2>
-      <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 auto 34px; max-width:600px">Pick a marketplace and see exactly what we run for you.</p>
-
-      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-bottom:38px">
-        <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="7">
-          <button onClick="{{ t.select }}" style="padding:10px 20px; border-radius:999px; font-family:var(--font-body); font-size:14px; font-weight:700; cursor:pointer; border:1px solid {{ t.border }}; background:{{ t.bg }}; color:{{ t.color }}; box-shadow:{{ t.shadow }}; transition:all 220ms var(--ease-out)">{{ t.label }}</button>
-        </sc-for>
-      </div>
-
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); justify-content:center; gap:20px">
-        <sc-for list="{{ visibleServices }}" as="s" hint-placeholder-count="10">
-          <div onMouseEnter="{{ s.enter }}" onMouseLeave="{{ s.leave }}" style="background:#FFFFFF; border:1px solid {{ s.border }}; border-radius:14px; padding:22px; display:flex; flex-direction:column; gap:12px; box-shadow:{{ s.shadow }}; transform:{{ s.lift }}; transition:all 220ms var(--ease-out); cursor:pointer">
-            <div style="width:42px; height:42px; border-radius:12px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:21px;height:21px">
-                <sc-for list="{{ s.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
-              </svg>
-            </div>
-            <div style="font-family:var(--font-display); font-weight:700; font-size:16px; line-height:1.3; color:var(--text-on-light)">{{ s.title }}</div>
-            <div style="font-size:13.5px; line-height:1.55; color:var(--text-secondary-on-light); flex:1">{{ s.desc }}</div>
-            <a href="{{ s.href }}" style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:800; color:var(--brand)">Learn More
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
-            </a>
-          </div>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= NEW YORK (dark) ================= -->
-  <sc-if value="{{ showNewYork }}" hint-placeholder-val="{{ true }}">
-    <section id="new-york" data-screen-label="New York" style="position:relative; background:#05080F; padding:96px 32px; overflow:hidden">
-      <div style="position:absolute; inset:0; background-image:url('assets/city/nyc-times.jpg'); background-size:cover; background-position:center; opacity:.28"></div>
-      <div style="position:absolute; inset:0; background:linear-gradient(90deg,#05080F 18%,rgba(5,8,15,.72) 55%,rgba(5,8,15,.55) 100%)"></div>
-      <div style="{{ newYorkWrapStyle }}">
-        <div>
-          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="left" hint-size="100%,16px">US Based · New York</x-import>
-          <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(30px,3.6vw,48px); line-height:1.1; letter-spacing:-.03em; margin:14px 0 20px">A US Company You<br>Can Meet in Person.</h2>
-          <p style="font-size:16.5px; line-height:1.7; color:var(--text-secondary); max-width:520px; margin:0 0 30px">
-            Our founder is based in New York, so you are hiring a US company with a real address and a real person you can sit across from — not an anonymous offshore team. Behind that base is a global team running stores for brands across the US and 15+ countries.
-          </p>
-          <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:560px">
-            <sc-for list="{{ nyFacts }}" as="f" hint-placeholder-count="3">
-              <div style="background:var(--surface-card); border:1px solid var(--border); border-radius:14px; padding:18px">
-                <div style="font-family:var(--font-display); font-weight:800; font-size:24px; color:#FFFFFF; margin-bottom:4px">{{ f.value }}</div>
-                <div style="font-size:12.5px; line-height:1.4; color:var(--text-muted)">{{ f.label }}</div>
-              </div>
-            </sc-for>
-          </div>
-        </div>
-        <div style="position:relative; border-radius:24px; overflow:hidden; border:1px solid rgba(11,92,248,.35); box-shadow:0 30px 80px rgba(0,0,0,.6)">
-          <img src="assets/city/nyc-skyline.jpg" alt="New York skyline" style="width:100%; height:420px; object-fit:cover; display:block; filter:saturate(.85)">
-          <div style="position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,92,248,.18) 0%,rgba(5,8,15,.85) 100%)"></div>
-          <div style="position:absolute; left:24px; bottom:24px; right:24px; display:flex; align-items:center; gap:12px; padding:16px 18px; border-radius:14px; background:rgba(15,23,40,.82); border:1px solid rgba(11,92,248,.4); backdrop-filter:blur(14px)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px;flex-shrink:0"><path d="M12 22a10 10 0 100-20 10 10 0 000 20z"></path><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"></path></svg>
-            <div>
-              <div style="font-size:14px; font-weight:800; color:#FFFFFF">New York base. Global team. Clients worldwide.</div>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </sc-if>
-
-  <!-- ================= WHY CHOOSE (light) ================= -->
-  <section id="why-choose" style="background:#F4F7FE; padding:90px 32px">
-    <div style="{{ whyWrapStyle }}">
-      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Why Choose EcomBigBull</x-import>
-      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 40px">An Operator, Not a Vendor</h2>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px">
-        <sc-for list="{{ whyItems }}" as="w" hint-placeholder-count="5">
-          <div class="ebb-why-card" style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:14px; padding:24px; box-shadow:0 2px 14px rgba(11,34,80,.05)">
-            <div class="ebb-why-icon" style="width:40px; height:40px; border-radius:999px; background:rgba(11,92,248,.10); display:flex; align-items:center; justify-content:center; color:var(--brand); margin-bottom:14px; transition:background 240ms var(--ease-out), color 240ms var(--ease-out), box-shadow 240ms var(--ease-out)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px">
-                <sc-for list="{{ w.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
-              </svg>
-            </div>
-            <div style="font-family:var(--font-display); font-weight:700; font-size:15.5px; color:var(--text-on-light); margin-bottom:7px">{{ w.title }}</div>
-            <div style="font-size:13.5px; line-height:1.55; color:var(--text-secondary-on-light)">{{ w.desc }}</div>
-          </div>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= RESULTS (dark) ================= -->
-  <section id="results" data-screen-label="Results" style="background:var(--navy-950); padding:92px 32px; border-top:1px solid var(--border)">
-    <div style="{{ resultsWrapStyle }}">
-      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Proven Results</x-import>
-      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; text-align:center; margin:14px 0 40px">Our Success Speaks</h2>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px">
-        <sc-for list="{{ results }}" as="r" hint-placeholder-count="4">
-          <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Card" padding="md" interactive="{{ true }}" hint-size="100%,190px">
-            <div style="font-family:var(--font-display); font-weight:800; font-size:34px; letter-spacing:-.02em; color:#FFFFFF">{{ r.value }}</div>
-            <div style="font-size:13.5px; line-height:1.5; color:var(--text-muted); margin-top:6px">{{ r.label }}</div>
-            <svg viewBox="0 0 240 56" preserveAspectRatio="none" style="width:100%; height:56px; margin-top:18px; display:block">
-              <defs><linearGradient id="{{ r.gradId }}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0B5CF8" stop-opacity="0.45"></stop><stop offset="100%" stop-color="#0B5CF8" stop-opacity="0"></stop></linearGradient></defs>
-              <path d="{{ r.area }}" fill="{{ r.fill }}"></path>
-              <path d="{{ r.line }}" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-          </x-import>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PROCESS (light, interactive) ================= -->
-  <section id="how-we-work" style="position:relative; overflow:hidden; background:linear-gradient(180deg,#FFFFFF 0%,#F4F7FE 100%); padding:90px 32px">
-    <div style="position:absolute; left:50%; top:-8%; width:640px; height:640px; transform:translateX(-50%); border-radius:999px; background:radial-gradient(circle, rgba(11,92,248,.10) 0%, rgba(11,92,248,0) 70%); animation:ebbGlow 8s ease-in-out infinite; pointer-events:none"></div>
-    <div style="{{ processWrapStyle }}">
-      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Our Process</x-import>
-      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); text-align:center; margin:14px 0 8px">How We Work</h2>
-      <p style="text-align:center; font-size:16px; color:var(--text-secondary-on-light); margin:0 0 44px">Click any step to see what happens inside it.</p>
-
-      <div style="position:relative; display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin-bottom:34px">
-        <div style="position:absolute; left:6%; right:6%; top:28px; height:2px; border-radius:2px; background:rgba(11,92,248,.14)"></div>
-        <div style="position:absolute; left:6%; top:28px; height:3px; border-radius:2px; width:{{ processProgress }}; background:linear-gradient(90deg,#3B82F6,#60A5FA,var(--brand),#3B82F6); background-size:300% 100%; box-shadow:0 0 10px rgba(11,92,248,.45); transition:width 420ms var(--ease-out); animation:ebbLineFlow 3.5s linear infinite"></div>
-        <div style="position:absolute; top:28px; left:calc(6% + {{ processProgress }}); width:12px; height:12px; margin-left:-6px; margin-top:-6px; border-radius:999px; background:#FFFFFF; transition:left 420ms var(--ease-out); animation:ebbStepPulse 2s ease-out infinite"></div>
-        <sc-for list="{{ steps }}" as="p" hint-placeholder-count="6">
-          <div onClick="{{ p.select }}" class="{{ p.wrapClass }}" style="position:relative; display:flex; flex-direction:column; align-items:center; gap:10px; cursor:pointer; opacity:{{ p.revealOpacity }}; transform:{{ p.revealTransform }}; transition:opacity 560ms var(--ease-out) {{ p.revealDelay }}, transform 560ms var(--ease-out) {{ p.revealDelay }}">
-            <div class="ebb-step-dot" style="width:56px; height:56px; border-radius:999px; display:flex; align-items:center; justify-content:center; background:{{ p.dotBg }}; border:2px solid {{ p.dotBorder }}; color:{{ p.dotColor }}; box-shadow:{{ p.dotShadow }}; transition:all 220ms var(--ease-out)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px">
-                <sc-for list="{{ p.paths }}" as="d" hint-placeholder-count="2"><path d="{{ d }}"></path></sc-for>
-              </svg>
-            </div>
-            <div class="ebb-step-num" style="font-size:11px; font-weight:800; letter-spacing:.14em; color:{{ p.numColor }}; transition:color 220ms var(--ease-out)">{{ p.num }}</div>
-            <div class="ebb-step-title" style="font-size:13.5px; font-weight:700; text-align:center; line-height:1.3; color:{{ p.titleColor }}; transition:color 220ms var(--ease-out)">{{ p.title }}</div>
-          </div>
-        </sc-for>
-      </div>
-
-      <div style="background:#FFFFFF; border-radius:24px; padding:34px 38px; box-shadow:0 16px 44px rgba(11,34,80,.12); display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:start; animation:{{ activeStepAnim }}">
-        <div style="font-family:var(--font-display); font-weight:800; font-size:64px; line-height:1; color:rgba(11,92,248,.18)">{{ activeStepNum }}</div>
-        <div>
-          <div style="font-family:var(--font-display); font-weight:800; font-size:24px; color:var(--text-on-light); margin-bottom:10px">{{ activeStepTitle }}</div>
-          <p style="font-size:15.5px; line-height:1.65; color:var(--text-secondary-on-light); margin:0 0 16px; max-width:720px">{{ activeStepDetail }}</p>
-          <div style="display:flex; flex-wrap:wrap; gap:8px">
-            <sc-for list="{{ activeStepChips }}" as="c" hint-placeholder-count="3">
-              <span style="padding:7px 14px; border-radius:999px; background:rgba(11,92,248,.08); color:var(--brand); font-size:12.5px; font-weight:700">{{ c }}</span>
-            </sc-for>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= TESTIMONIALS (light) ================= -->
-  <section id="testimonials" style="background:#F4F7FE; padding:90px 32px">
-    <div style="{{ testimonialsWrapStyle }}">
-      <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.SectionLabel" align="center" hint-size="100%,16px">Client Testimonials</x-import>
-      <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(29px,3.4vw,44px); letter-spacing:-.025em; color:var(--text-on-light); margin:14px 0 38px">What Our Clients Say</h2>
-
-      <div style="background:#FFFFFF; border:1px solid rgba(11,34,80,.08); border-radius:24px; padding:46px 52px; box-shadow:0 20px 60px rgba(11,34,80,.09); position:relative">
-        <div style="font-family:var(--font-display); font-size:72px; line-height:.6; color:rgba(11,92,248,.18); margin-bottom:14px">“</div>
-        <p style="font-family:var(--font-display); font-weight:600; font-size:clamp(18px,2vw,23px); line-height:1.5; letter-spacing:-.015em; color:var(--text-on-light); margin:0 0 26px; text-wrap:pretty">{{ activeQuote }}</p>
-        <div style="display:flex; align-items:center; justify-content:center; gap:14px">
-          <div style="width:52px; height:52px; border-radius:999px; background:linear-gradient(140deg,rgba(11,92,248,.18),rgba(11,92,248,.06)); border:1px solid rgba(11,92,248,.22); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-size:16px; font-weight:800; color:var(--brand)">{{ activeInitials }}</div>
-          <div style="text-align:left">
-            <div style="font-size:15px; font-weight:800; color:var(--text-on-light)">{{ activeAuthor }}</div>
-            <div style="font-size:13px; color:var(--text-secondary-on-light)">{{ activeRole }}</div>
-          </div>
-          <div style="display:flex; gap:3px; margin-left:8px; color:var(--gold)">
-            <sc-for list="{{ fiveStars }}" as="st" hint-placeholder-count="5">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-            </sc-for>
-          </div>
-        </div>
-      </div>
-
-      <div style="display:flex; justify-content:center; gap:10px; margin-top:26px">
-        <sc-for list="{{ dots }}" as="d" hint-placeholder-count="3">
-          <button onClick="{{ d.select }}" style="width:{{ d.w }}; height:9px; border-radius:999px; border:none; cursor:pointer; background:{{ d.bg }}; transition:all 220ms var(--ease-out)"></button>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= CTA (dark) ================= -->
-  <section style="background:var(--navy-950); padding:88px 32px">
-    <div style="max-width:1200px; margin:0 auto; position:relative; overflow:hidden; border-radius:24px; border:1px solid rgba(11,92,248,.4); background:linear-gradient(120deg,#0A2B7A 0%,#0B5CF8 55%,#0A3FB0 100%); padding:52px 56px; display:grid; grid-template-columns:minmax(0,1.2fr) auto; gap:40px; align-items:center; box-shadow:0 30px 80px rgba(11,92,248,.28)">
-      <div style="position:absolute; right:-40px; bottom:-30px; width:340px; opacity:.16"><img src="assets/bull-mark.png" alt="" style="width:100%"></div>
-      <div style="position:relative">
-        <h2 style="font-family:var(--font-display); font-weight:800; font-size:clamp(25px,3.1vw,38px); line-height:1.18; letter-spacing:-.025em; margin:0 0 12px">Ready to Build, Manage &amp; Grow<br>Your eCommerce Business?</h2>
-        <p style="font-size:16px; color:rgba(255,255,255,.86); margin:0 0 24px">Book a free strategy call with our US-based team today.</p>
-        <div style="display:flex; flex-wrap:wrap; gap:22px">
-          <sc-for list="{{ assurances }}" as="a" hint-placeholder-count="3">
-            <div style="display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; color:rgba(255,255,255,.92)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M20 6L9 17l-5-5"></path></svg>{{ a }}
-            </div>
-          </sc-for>
-        </div>
-      </div>
-      <div style="position:relative">
-        <button onClick="{{ openModal }}" style="padding:18px 34px; border-radius:999px; border:none; background:#FFFFFF; color:#0A3FB0; font-family:var(--font-body); font-size:16px; font-weight:800; cursor:pointer; box-shadow:0 14px 40px rgba(0,0,0,.28); white-space:nowrap">Book Free Strategy Call</button>
-      </div>
-    </div>
-  </section>
-
-  <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Footer" class="ebb-footer" logo-src="assets/logo.png" columns="{{ footerColumns }}" socials="{{ noSocials }}" contact="{{ footerContact }}" copyright="© 2026 EcomBigBull. All Rights Reserved." hint-size="100%,340px"></x-import>
-
-  <!-- ================= BOOKING MODAL ================= -->
-  <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
-    <div onClick="{{ closeModal }}" style="position:fixed; inset:0; z-index:200; background:rgba(3,6,12,.78); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; padding:24px">
-      <div onClick="{{ stop }}" style="width:100%; max-width:520px; background:var(--navy-800); border:1px solid rgba(11,92,248,.35); border-radius:24px; padding:34px; box-shadow:0 40px 100px rgba(0,0,0,.7); animation:ebbRise 260ms var(--ease-out)">
-        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
-          <div style="text-align:center; padding:20px 0">
-            <div style="width:62px; height:62px; border-radius:999px; background:rgba(11,92,248,.14); display:flex; align-items:center; justify-content:center; margin:0 auto 18px; color:var(--brand)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px"><path d="M20 6L9 17l-5-5"></path></svg>
-            </div>
-            <div style="font-family:var(--font-display); font-weight:800; font-size:24px; margin-bottom:8px">You're on the calendar.</div>
-            <p style="font-size:15px; color:var(--text-secondary); margin:0 0 22px">Our team will reach out within one business day.</p>
-            <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="secondary" on-click="{{ closeModal }}" hint-size="auto,44px">Close</x-import>
-          </div>
-        </sc-if>
-        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
-          <div>
-            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:22px">
-              <div>
-                <div style="font-family:var(--font-display); font-weight:800; font-size:24px; letter-spacing:-.02em">Book a Free Strategy Call</div>
-                <div style="font-size:14px; color:var(--text-muted); margin-top:6px">30 minutes. No pitch deck. Just your numbers.</div>
-              </div>
-              <button onClick="{{ closeModal }}" style="background:transparent; border:none; color:var(--text-muted); cursor:pointer; padding:4px">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:20px;height:20px"><path d="M18 6L6 18"></path><path d="M6 6l12 12"></path></svg>
-              </button>
-            </div>
-            <div style="display:grid; gap:12px; margin-bottom:20px">
-              <sc-for list="{{ fields }}" as="f" hint-placeholder-count="4">
-                <input placeholder="{{ f.placeholder }}" style="width:100%; padding:14px 16px; border-radius:12px; background:var(--navy-900); border:1px solid var(--border); color:#FFFFFF; font-family:var(--font-body); font-size:15px; outline:none">
-              </sc-for>
-            </div>
-            <x-import component-from-global-scope="EcomBigBullDesignSystem_b5ea59.Button" variant="primary" size="lg" full-width="{{ true }}" on-click="{{ submit }}" hint-size="100%,52px">Request My Call</x-import>
-            <div style="text-align:center; font-size:12.5px; color:var(--text-tertiary); margin-top:14px">No long-term contract · 100% confidential</div>
-          </div>
-        </sc-if>
-      </div>
-    </div>
-  </sc-if>
-
-  <!-- WhatsApp float -->
-  <button onClick="{{ openModal }}" title="Chat on WhatsApp" style="position:fixed; right:24px; bottom:24px; z-index:150; width:56px; height:56px; border-radius:999px; border:none; background:var(--whatsapp); cursor:pointer; box-shadow:0 12px 34px rgba(37,211,102,.4); display:flex; align-items:center; justify-content:center">
-    <svg viewBox="0 0 24 24" fill="#FFFFFF" style="width:28px;height:28px"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"></path></svg>
-  </button>
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;orbitSpeed&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;showNewYork&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;autoRotateTestimonials&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
-const P = {
-  rocket: ["M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z","M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z","M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0","M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"],
-  pkg: ["M16.5 9.4L7.5 4.21","M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z","M3.27 6.96L12 12.01l8.73-5.05","M12 22.08V12"],
-  tag: ["M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z","M7 7h.01"],
-  store: ["M2 7l1.8-4h16.4L22 7","M2 7h20v2.5a3.2 3.2 0 01-6.4 0 3.2 3.2 0 01-6.4 0 3.2 3.2 0 01-6.4 0V7z","M4 12v9h16v-9","M9 21v-5h6v5"],
-  search: ["M11 19a8 8 0 100-16 8 8 0 000 16z","M21 21l-4.35-4.35"],
-  list: ["M8 6h13","M8 12h13","M8 18h13","M3 6h.01","M3 12h.01","M3 18h.01"],
-  mega: ["M3 11l18-5v12L3 14v-3z","M11.6 16.8a3 3 0 11-5.8-1.6"],
-  clip: ["M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2","M15 2H9a1 1 0 00-1 1v2a1 1 0 001 1h6a1 1 0 001-1V3a1 1 0 00-1-1z","M9 14l2 2 4-4"],
-  trend: ["M22 7l-8.5 8.5-5-5L2 17","M16 7h6v6"],
-  db: ["M3 5a9 3 0 1018 0 9 3 0 10-18 0","M3 5v14a9 3 0 0018 0V5","M3 12a9 3 0 0018 0"],
-  users: ["M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2","M9 11a4 4 0 100-8 4 4 0 000 8z","M23 21v-2a4 4 0 00-3-3.87","M16 3.13a4 4 0 010 7.75"],
-  userCheck: ["M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2","M8.5 11a4 4 0 100-8 4 4 0 000 8z","M17 11l2 2 4-4"],
-  file: ["M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z","M14 2v6h6","M16 13H8","M16 17H8"],
-  cal: ["M8 2v4","M16 2v4","M3 10h18","M21 6a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6z","M9 16l2 2 4-4"],
-  chat: ["M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"],
-  map: ["M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z","M8 2v16","M16 6v16"],
-  wrench: ["M14.7 6.3a4 4 0 105.4 5.4l-2.7-2.7 2.1-2.1-2.7-2.7-2.1 2.1z","M13.5 10.5L4 20a2.1 2.1 0 003 3l9.5-9.5"],
-  gear: ["M12 15a3 3 0 100-6 3 3 0 000 6z","M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 008 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.14.36.44.63.8.76H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"]
-};
+<main id="main">
 
-const ALL_P = ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"];
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-in">
+    <div>
+      <p class="place"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><path d="M12 13a3 3 0 100-6 3 3 0 000 6z"/></svg>New York based, serving clients worldwide</p>
+      <h1><span>We Build.</span> <span>We Manage.</span> <span>You Grow.</span></h1>
+      <p class="lead">We launch, manage and scale brands on Amazon, TikTok Shop, Shopify, Walmart and eBay. One US-based team, from first product photo to monthly growth.</p>
+      <div class="acts"><button class="btn btn-p" type="button" data-book>Book a Free Strategy Call</button><a class="btn btn-g" href="#results">See Client Results</a></div>
+      <p class="trust">Trusted by <b>120+ eCommerce brands</b> worldwide</p>
+    </div>
+    <div class="stage">
+      <svg class="ring" viewBox="0 0 1000 840" aria-hidden="true"><g fill="none" stroke="#3B82F6" transform="rotate(-8 500 420)"><ellipse cx="500" cy="420" rx="425" ry="290" stroke-opacity=".6" stroke-width="2"/><ellipse cx="500" cy="420" rx="472" ry="332" stroke-opacity=".22" stroke-width="1.5"/></g></svg>
+      <img class="bull" src="assets/bull.webp" alt="The EcomBigBull bull charging out of a shopping cart" width="1500" height="1069" fetchpriority="high">
+      <div class="chip" data-name="Amazon" data-note="FBA, PPC, Brand Registry"><img src="assets/platforms/amazon.svg" alt="Amazon" width="60" height="60"></div>
+      <div class="chip" data-name="Walmart" data-note="WFS, listings, account health"><img src="assets/platforms/walmart.svg" alt="Walmart" width="60" height="60"></div>
+      <div class="chip" data-name="Shopify" data-note="Builds, CRO, retention"><img src="assets/platforms/shopify.svg" alt="Shopify" width="60" height="60"></div>
+      <div class="chip" data-name="TikTok Shop" data-note="Creators, live, shop ads"><img src="assets/platforms/tiktok.svg" alt="TikTok Shop" width="60" height="60"></div>
+      <div class="chip" data-name="eBay" data-note="Store setup, promoted listings"><img src="assets/platforms/ebay.svg" alt="eBay" width="60" height="60"></div>
+      <div class="now"><button class="spin" type="button" aria-label="Pause animation"></button><p><b>Amazon</b> <span>FBA, PPC, Brand Registry</span></p></div>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div><b data-count>250+</b><span>Stores managed</span></div>
+    <div><b data-count>$100M+</b><span>Revenue generated</span></div>
+    <div><b data-count>98%</b><span>Client satisfaction</span></div>
+    <div><b data-count>15+</b><span>Countries served</span></div>
+  </div>
+</section>
+<div class="strip wrap" id="platforms"><h2 class="sr">Platforms we manage</h2><ul><li><img src="assets/platforms/amazon.svg" alt="" width="34" height="34">Amazon</li><li><img src="assets/platforms/ebay.svg" alt="" width="34" height="34">eBay</li><li><img src="assets/platforms/walmart.svg" alt="" width="34" height="34">Walmart</li><li><img src="assets/platforms/tiktok.svg" alt="" width="34" height="34">TikTok Shop</li><li><img src="assets/platforms/shopify.svg" alt="" width="34" height="34">Shopify</li></ul></div>
 
-const SERVICES = [
-  { title: "Private Label Launch", desc: "From product research to brand launch and ranking.", tags: ["Amazon", "Walmart", "Shopify", "Strategy"], paths: P.rocket, link: "private-label" },
-  { title: "Amazon Management", desc: "FBA, FBM, PPC, SEO and full account management.", tags: ["Amazon"], paths: P.pkg, link: "marketplaces" },
-  { title: "eBay Management", desc: "Store setup, listing optimization and performance marketing.", tags: ["eBay"], paths: P.tag, link: "marketplaces" },
-  { title: "Walmart Management", desc: "WFS, listings, ads and account health management.", tags: ["Walmart"], paths: P.store, link: "marketplaces" },
-  { title: "TikTok Shop Management", desc: "Store setup, creator content, ads and growth strategies.", tags: ["TikTok Shop"], paths: P.mega, link: "marketplaces" },
-  { title: "Shopify Growth", desc: "Store development, CRO and performance marketing.", tags: ["Shopify"], paths: P.trend, link: "shopify" },
-  { title: "Product Research", desc: "High-demand product research and demand validation.", tags: ALL_P.concat(["Strategy"]), paths: P.search, link: "foundations" },
-  { title: "Listing Optimization", desc: "SEO-optimized listings that convert and rank higher.", tags: ALL_P.concat(["Strategy"]), paths: P.list, link: "foundations" },
-  { title: "PPC & Advertising", desc: "Data-driven ad campaigns built for maximum ROAS.", tags: ["Amazon", "Walmart", "TikTok Shop", "Shopify", "Strategy"], paths: P.mega, link: "amazon-advertising" },
-  { title: "Store Audit", desc: "In-depth audit to identify gaps and growth opportunities.", tags: ALL_P.concat(["Strategy"]), paths: P.clip, link: "foundations" }
-];
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="svc-head"><div><h2>End-to-End eCommerce Solutions</h2><p class="lead">Pick a marketplace and see exactly what we run for you.</p>
+      <div class="tabs" role="group" aria-label="Filter services by platform"><button type="button" data-tab="All" aria-pressed="true">All</button><button type="button" data-tab="Amazon" aria-pressed="false">Amazon</button><button type="button" data-tab="eBay" aria-pressed="false">eBay</button><button type="button" data-tab="Walmart" aria-pressed="false">Walmart</button><button type="button" data-tab="TikTok Shop" aria-pressed="false">TikTok Shop</button><button type="button" data-tab="Shopify" aria-pressed="false">Shopify</button><button type="button" data-tab="Strategy" aria-pressed="false">Strategy</button></div></div></div>
+    <div class="svc">
+      <div class="svc-media" aria-hidden="true">
+        <img data-for="private-label" src="assets/services/private-label.webp" alt="" width="1100" height="1100" loading="lazy" class="on">
+        <img data-for="amazon-mgmt" src="assets/services/amazon-mgmt.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="ebay" src="assets/services/ebay.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="walmart" src="assets/services/walmart.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="tiktok" src="assets/services/tiktok.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="shopify" src="assets/services/shopify.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="research" src="assets/services/research.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="content" src="assets/services/content.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="amazon-ads" src="assets/services/amazon-ads.webp" alt="" width="1100" height="1100" loading="lazy">
+        <img data-for="reporting" src="assets/services/reporting.webp" alt="" width="1100" height="1100" loading="lazy">
+        <div class="svc-cap"><b></b><span></span></div>
+      </div>
+      <div>
+        <a class="row" href="services.html#private-label" data-id="private-label" data-tags="Amazon|Walmart|Shopify|Strategy"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span><span><strong>Private Label Launch</strong><em>From product research to brand launch and ranking.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#amazon" data-id="amazon-mgmt" data-tags="Amazon"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 9.4L7.5 4.21"/><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg></span><span><strong>Amazon Management</strong><em>FBA, FBM, PPC, SEO and full account management.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#ebay" data-id="ebay" data-tags="eBay"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><path d="M7 7h.01"/></svg></span><span><strong>eBay Management</strong><em>Store setup, listing optimization and performance marketing.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#walmart" data-id="walmart" data-tags="Walmart"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7l1.8-4h16.4L22 7"/><path d="M2 7h20v2.5a3.2 3.2 0 01-6.4 0 3.2 3.2 0 01-6.4 0 3.2 3.2 0 01-6.4 0V7z"/><path d="M4 12v9h16v-9"/><path d="M9 21v-5h6v5"/></svg></span><span><strong>Walmart Management</strong><em>WFS, listings, ads and account health management.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#tiktok" data-id="tiktok" data-tags="TikTok Shop"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 11-5.8-1.6"/></svg></span><span><strong>TikTok Shop Management</strong><em>Store setup, creator content, ads and growth strategies.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#shopify" data-id="shopify" data-tags="Shopify"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><span><strong>Shopify Growth</strong><em>Store development, CRO and performance marketing.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#foundations" data-id="research" data-tags="Amazon|eBay|Walmart|TikTok Shop|Shopify|Strategy"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16z"/><path d="M21 21l-4.35-4.35"/></svg></span><span><strong>Product Research</strong><em>High-demand product research and demand validation.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#foundations" data-id="content" data-tags="Amazon|eBay|Walmart|TikTok Shop|Shopify|Strategy"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg></span><span><strong>Listing Optimization</strong><em>SEO-optimized listings that convert and rank higher.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#amazon-advertising" data-id="amazon-ads" data-tags="Amazon|Walmart|TikTok Shop|Shopify|Strategy"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 11-5.8-1.6"/></svg></span><span><strong>PPC &amp; Advertising</strong><em>Data-driven ad campaigns built for maximum ROAS.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+        <a class="row" href="services.html#foundations" data-id="reporting" data-tags="Amazon|eBay|Walmart|TikTok Shop|Shopify|Strategy"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><path d="M15 2H9a1 1 0 00-1 1v2a1 1 0 001 1h6a1 1 0 001-1V3a1 1 0 00-1-1z"/><path d="M9 14l2 2 4-4"/></svg></span><span><strong>Store Audit</strong><em>In-depth audit to identify gaps and growth opportunities.</em></span><span class="go"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
 
-const TABS = ["All", "Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify", "Strategy"];
+<section class="sec dark" id="results">
+  <div class="wrap">
+    <h2>Brands We Took to Market</h2>
+    <p class="lead">Two launches, from the first brand decisions to live stores and paid growth.</p>
+    <div class="cases">
+      <article class="case cevi">
+        <div class="case-art">
+          <figure><img src="assets/work/cevi-najwa.webp" alt="Red Najwa Seduction perfume bottle by Cevi with raspberries and smoke" width="1000" height="771" loading="lazy"></figure>
+          <figure><img src="assets/work/cevi-najwa-2.webp" alt="Najwa Seduction bottle resting on driftwood" width="800" height="599" loading="lazy"></figure>
+          <figure class="phone"><img src="assets/work/cevi-store.webp" alt="The Cevi Perfumes store on a phone, showing new releases" width="520" height="1125" loading="lazy"></figure>
+        </div>
+        <div class="case-txt">
+          <p class="case-name" style="margin-top:0">Cevi Perfumes</p>
+          <h3>A UAE fragrance house, launched in the US.</h3>
+          <p>We set the foundation of the brand and worked out who it is for. Then we launched it on three channels, and kept growing it with social creatives and performance marketing.</p>
+          <ul class="chan" aria-label="Launched on"><li><img src="assets/platforms/amazon.svg" alt="" width="22" height="22">Amazon</li><li><img src="assets/platforms/tiktok.svg" alt="" width="22" height="22">TikTok Shop</li><li><img src="assets/platforms/shopify.svg" alt="" width="22" height="22">Shopify</li></ul>
+          <ul class="did"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Brand foundations</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Audience research</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>A+ Content listings</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Product imagery and photoshoot</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Social media creatives</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Performance marketing</li></ul>
+          <a class="visit" href="https://ceviperfumes.us/" target="_blank" rel="noopener">Visit ceviperfumes.us</a>
+        </div>
+      </article>
+      <article class="case mos">
+        <div class="case-txt">
+          <p class="case-name" style="margin-top:0">Mosaics Boutique &amp; Tea</p>
+          <h3>An organic tea brand, ready for TikTok Shop and Shopify.</h3>
+          <p>The same playbook for a very different shelf. We shaped how the teas look and who they speak to, built the product imagery, and launched the brand on TikTok Shop and Shopify.</p>
+          <ul class="chan" aria-label="Launched on"><li><img src="assets/platforms/tiktok.svg" alt="" width="22" height="22">TikTok Shop</li><li><img src="assets/platforms/shopify.svg" alt="" width="22" height="22">Shopify</li></ul>
+          <ul class="did"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Brand direction</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Audience research</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Product listings</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Product imagery</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Social media creatives</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Performance marketing</li></ul>
+          <a class="visit" href="https://mosaicsbat.com/" target="_blank" rel="noopener">Visit mosaicsbat.com</a>
+        </div>
+        <div class="case-art">
+          <figure><img src="assets/work/mosaics-lifestyle.webp" alt="Mosaics Blackberry Sage Oolong pouch beside a glass of tea on a porch table" width="1000" height="1000" loading="lazy"></figure>
+          <figure><img src="assets/work/mosaics-hot-iced.webp" alt="Mosaics Blue Butterfly tea served hot and iced" width="900" height="900" loading="lazy"></figure>
+          <figure><img src="assets/work/mosaics-social.webp" alt="Mosaics social media creative: Sip and Smile, Teas in Style" width="800" height="800" loading="lazy"></figure>
+        </div>
+      </article>
+    </div>
+    <div class="nums">
+      <div><b data-count>$3.2M+</b><span>Revenue generated for a single Amazon brand</span></div>
+      <div><b data-count>400%</b><span>Average sales growth within 6 months</span></div>
+      <div><b data-count>200K+</b><span>Orders managed across all platforms</span></div>
+      <div><b data-count>50+</b><span>Brands successfully launched</span></div>
+    </div>
+  </div>
+</section>
 
-const CHIPS = [
-  { name: "Amazon", note: "FBA · PPC · Brand Registry" },
-  { name: "Walmart", note: "WFS · Listings · Account health" },
-  { name: "Shopify", note: "Builds · CRO · Retention" },
-  { name: "TikTok Shop", note: "Creators · Live · Shop Ads" },
-  { name: "eBay", note: "Store setup · Promoted listings" }
-];
+<section class="sec tint" id="why-choose">
+  <div class="wrap">
+    <h2>An Operator, Not a Vendor</h2>
+    <p class="lead">Why brands choose EcomBigBull to run their stores.</p>
+    <ul class="why">
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5a9 3 0 1018 0 9 3 0 10-18 0"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/></svg></span><div class="t"><h3>Data-Driven Strategies</h3><p>We use advanced analytics to drive measurable growth.</p></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><path d="M9 11a4 4 0 100-8 4 4 0 000 8z"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span><div class="t"><h3>Experienced Team</h3><p>eCommerce experts with years of proven success.</p></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><path d="M8.5 11a4 4 0 100-8 4 4 0 000 8z"/><path d="M17 11l2 2 4-4"/></svg></span><div class="t"><h3>Dedicated Account Manager</h3><p>One expert to handle and grow your business.</p></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><div class="t"><h3>Transparent Reporting</h3><p>Real-time insights and clear communication.</p></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/><path d="M21 6a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6z"/><path d="M9 16l2 2 4-4"/></svg></span><div class="t"><h3>Weekly Performance Reports</h3><p>Stay informed with weekly updates and action plans.</p></div></li>
+    </ul>
+  </div>
+</section>
 
-const STEPS = [
-  { num: "01", title: "Free Consultation", paths: P.chat, detail: "A 30-minute call where we look at your current numbers, your category and where the leaks are. You leave with a read on your account whether or not you hire us.", chips: ["Account review", "Category read", "No obligation"] },
-  { num: "02", title: "Strategy & Planning", paths: P.map, detail: "We build a marketplace-by-marketplace growth plan: which SKUs lead, what pricing holds margin, and the 90-day sequence to get there.", chips: ["90-day roadmap", "SKU prioritization", "Margin model"] },
-  { num: "03", title: "Store Setup", paths: P.wrench, detail: "Listings, catalog structure, A+ content, storefront and compliance — built or rebuilt to the standard each marketplace actually rewards.", chips: ["Listings & A+", "Catalog hygiene", "Compliance"] },
-  { num: "04", title: "Launch", paths: P.rocket, detail: "Ranking campaigns, launch ads and review velocity run together so the product lands on page one instead of drifting there.", chips: ["Rank campaigns", "Launch ads", "Review velocity"] },
-  { num: "05", title: "Scale", paths: P.trend, detail: "We push ad spend where ROAS proves out, expand into adjacent marketplaces, and widen the catalog off real demand data.", chips: ["ROAS scaling", "New marketplaces", "Catalog expansion"] },
-  { num: "06", title: "Ongoing Management", paths: P.gear, detail: "A dedicated account manager, weekly performance reports, and same-day answers in your timezone.", chips: ["Dedicated AM", "Weekly reporting", "EST-hours support"] }
-];
+<section class="sec ny" id="new-york">
+  <div class="wrap">
+    <h2>A US Company You Can Meet in Person</h2>
+    <p class="lead">Our founder is based in New York, so you are hiring a US company with a real person you can sit across from. Behind that base is a global team running stores for brands across the US and 15+ countries.</p>
+    <div class="facts"><div><b>NYC</b><span>US base, meet us in person</span></div><div><b>Global</b><span>Team and clients worldwide</span></div><div><b>US Co.</b><span>Contract with a US entity</span></div></div>
+  </div>
+</section>
 
-const WHY = [
-  { title: "Data-Driven Strategies", desc: "We use advanced analytics to drive measurable growth.", paths: P.db },
-  { title: "Experienced Team", desc: "eCommerce experts with years of proven success.", paths: P.users },
-  { title: "Dedicated Account Manager", desc: "One expert to handle and grow your business.", paths: P.userCheck },
-  { title: "Transparent Reporting", desc: "Real-time insights and clear communication.", paths: P.file },
-  { title: "Weekly Performance Reports", desc: "Stay informed with weekly updates and action plans.", paths: P.cal }
-];
+<section class="sec tint proc" id="how-we-work">
+  <div class="pin"><div class="wrap">
+    <h2>How We Work</h2>
+    <p class="lead">Six steps, from the first call to day-to-day management.</p>
+    <ol>
+      <li class="line" aria-hidden="true"><i></i></li>
+      <li><button class="step-btn" type="button"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></span><strong>Free Consultation</strong></button><div class="det" data-n="1"><h3>Free Consultation</h3><p>A 30-minute call where we look at your current numbers, your category and where the leaks are. You leave with a read on your account whether or not you hire us.</p><ul><li>Account review</li><li>Category read</li><li>No obligation</li></ul></div></li>
+      <li><button class="step-btn" type="button"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16"/><path d="M16 6v16"/></svg></span><strong>Strategy &amp; Planning</strong></button><div class="det" data-n="2"><h3>Strategy &amp; Planning</h3><p>We build a marketplace-by-marketplace growth plan: which SKUs lead, what pricing holds margin, and the 90-day sequence to get there.</p><ul><li>90-day roadmap</li><li>SKU prioritization</li><li>Margin model</li></ul></div></li>
+      <li><button class="step-btn" type="button"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 105.4 5.4l-2.7-2.7 2.1-2.1-2.7-2.7-2.1 2.1z"/><path d="M13.5 10.5L4 20a2.1 2.1 0 003 3l9.5-9.5"/></svg></span><strong>Store Setup</strong></button><div class="det" data-n="3"><h3>Store Setup</h3><p>Listings, catalog structure, A+ content, storefront and compliance — built or rebuilt to the standard each marketplace actually rewards.</p><ul><li>Listings &amp; A+</li><li>Catalog hygiene</li><li>Compliance</li></ul></div></li>
+      <li><button class="step-btn" type="button"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span><strong>Launch</strong></button><div class="det" data-n="4"><h3>Launch</h3><p>Ranking campaigns, launch ads and review velocity run together so the product lands on page one instead of drifting there.</p><ul><li>Rank campaigns</li><li>Launch ads</li><li>Review velocity</li></ul></div></li>
+      <li><button class="step-btn" type="button"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><strong>Scale</strong></button><div class="det" data-n="5"><h3>Scale</h3><p>We push ad spend where ROAS proves out, expand into adjacent marketplaces, and widen the catalog off real demand data.</p><ul><li>ROAS scaling</li><li>New marketplaces</li><li>Catalog expansion</li></ul></div></li>
+      <li><button class="step-btn" type="button"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 008 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.14.36.44.63.8.76H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></span><strong>Ongoing Management</strong></button><div class="det" data-n="6"><h3>Ongoing Management</h3><p>A dedicated account manager, weekly performance reports, and same-day answers in your timezone.</p><ul><li>Dedicated AM</li><li>Weekly reporting</li><li>EST-hours support</li></ul></div></li>
+    </ol>
+  </div></div>
+</section>
 
-const RESULTS = [
-  { prefix: "$", target: 3.2, decimals: 1, suffix: "M+", label: "Revenue generated for a single Amazon brand", seed: 1 },
-  { prefix: "", target: 400, decimals: 0, suffix: "%", label: "Average sales growth within 6 months", seed: 2 },
-  { prefix: "", target: 200, decimals: 0, suffix: "K+", label: "Orders managed across all platforms", seed: 3 },
-  { prefix: "", target: 50, decimals: 0, suffix: "+", label: "Brands successfully launched", seed: 4 }
-];
+<section class="sec" id="testimonials">
+  <div class="wrap">
+    <h2>What Our Clients Say</h2>
+    <div class="quotes">
+      <figure><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><blockquote>“EcomBigBull helped us launch our Amazon brand from scratch and hit $100K/month in revenue within six months. Highly recommended.”</blockquote><figcaption><b>John D.</b><span>Private Label Brand, USA</span></figcaption></figure>
+      <figure><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><blockquote>“Their team is professional, responsive, and delivers real results. Our TikTok Shop is growing like never before.”</blockquote><figcaption><b>Sarah K.</b><span>DTC Beauty, United Kingdom</span></figcaption></figure>
+      <figure><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><blockquote>“Best eCommerce agency we’ve worked with. Transparent reporting and amazing support: we always know where we stand.”</blockquote><figcaption><b>Mike R.</b><span>Home Goods, Canada</span></figcaption></figure>
+    </div>
+  </div>
+</section>
 
-const TESTIMONIALS = [
-  { quote: "EcomBigBull helped us launch our Amazon brand from scratch and hit $100K/month in revenue within six months. Highly recommended.", author: "John D.", role: "Private Label Brand · USA" },
-  { quote: "Their team is professional, responsive, and delivers real results. Our TikTok Shop is growing like never before.", author: "Sarah K.", role: "DTC Beauty · United Kingdom" },
-  { quote: "Best eCommerce agency we've worked with. Transparent reporting and amazing support — we always know where we stand.", author: "Mike R.", role: "Home Goods · Canada" }
-];
-
-const STATS = [
-  { target: 250, prefix: "", suffix: "+", label: "Stores Managed" },
-  { target: 100, prefix: "$", suffix: "M+", label: "Revenue Generated" },
-  { target: 98, prefix: "", suffix: "%", label: "Client Satisfaction" },
-  { target: 15, prefix: "", suffix: "+", label: "Countries Served" }
-];
-
-function spark(seed) {
-  let v = 26; const pts = [];
-  for (let i = 0; i <= 12; i++) {
-    v = Math.max(8, Math.min(50, v + (Math.sin(i * 1.7 + seed * 2.3) * 6) + i * 0.9));
-    pts.push([i * 20, 56 - v]);
-  }
-  const line = pts.map((p, i) => (i ? "L" : "M") + p[0] + " " + p[1].toFixed(1)).join(" ");
-  return { line: line, area: line + " L240 56 L0 56 Z" };
-}
-
-class Component extends DCLogic {
-  constructor(props) {
-    super(props);
-    this.chipEls = [];
-    this.angle = 0;
-    this.counted = false;
-    this.prefersReducedMotion = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    this.resultsCounted = false;
-    this.state = { scrolled: false, tab: "All", hovered: -1, step: 0, testi: 0, chip: 0, paused: false, modal: false, submitted: false, progress: 0, navActive: 0, revealed: new Set(), resultsProgress: this.prefersReducedMotion ? 1 : 0 };
-  }
-
-  componentDidMount() {
-    this._onScroll = () => {
-      const y = window.scrollY || document.documentElement.scrollTop || 0;
-      if ((y > 12) !== this.state.scrolled) this.setState({ scrolled: y > 12 });
-      const resultsEl = document.getElementById("results");
-      const platformsEl = document.getElementById("platforms");
-      let nav = 0;
-      if (resultsEl && resultsEl.getBoundingClientRect().top <= 140) nav = 2;
-      else if (platformsEl && platformsEl.getBoundingClientRect().top <= 140) nav = 1;
-      if (nav !== this.state.navActive) this.setState({ navActive: nav });
-    };
-    window.addEventListener("scroll", this._onScroll, { passive: true });
-
-    const revealIds = ["services", "new-york", "why-choose", "results", "how-we-work", "testimonials"];
-    if (this.prefersReducedMotion || !("IntersectionObserver" in window)) {
-      this.setState({ revealed: new Set(revealIds), resultsProgress: 1 });
-    } else {
-      this.io = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            if (entry.target.id === "results") this.runResultsCounter();
-            this.setState((s) => {
-              const next = new Set(s.revealed);
-              next.add(entry.target.id);
-              return { revealed: next };
-            });
-            this.io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-      revealIds.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) this.io.observe(el);
-      });
-    }
-
-    let last = performance.now();
-    const tick = (t) => {
-      const dt = Math.min(50, t - last); last = t;
-      const speed = typeof this.props.orbitSpeed === "number" ? this.props.orbitSpeed : 1;
-      if (!this.state.paused) this.angle += dt * 0.0085 * speed;
-      if (this.ring) this.ring.style.transform = "rotate(" + this.angle + "deg)";
-      for (let i = 0; i < this.chipEls.length; i++) {
-        if (this.chipEls[i]) this.chipEls[i].style.transform = "rotate(" + (-this.angle) + "deg)";
-      }
-      this.raf = requestAnimationFrame(tick);
-    };
-    this.raf = requestAnimationFrame(tick);
-
-    this.startedAt = performance.now();
-    this.watch = setInterval(() => {
-      if (this.counted) { clearInterval(this.watch); return; }
-      const el = this.statsEl;
-      const past = performance.now() - this.startedAt > 2000;
-      if (past || (el && el.getBoundingClientRect().top < window.innerHeight * 0.9)) this.runCounters();
-    }, 200);
-
-    this.timer = setInterval(() => {
-      if (this.props.autoRotateTestimonials === false) return;
-      this.setState((s) => ({ testi: (s.testi + 1) % TESTIMONIALS.length }));
-    }, 7000);
-  }
-
-  componentWillUnmount() {
-    window.removeEventListener("scroll", this._onScroll);
-    cancelAnimationFrame(this.raf);
-    clearInterval(this.timer);
-    clearInterval(this.watch);
-    if (this.io) this.io.disconnect();
-  }
-
-  runCounters() {
-    if (this.counted) return;
-    this.counted = true;
-    const start = performance.now(), dur = 1400;
-    const step = (t) => {
-      const p = Math.min(1, (t - start) / dur);
-      this.setState({ progress: 1 - Math.pow(1 - p, 3) });
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }
-
-  runResultsCounter() {
-    if (this.resultsCounted) return;
-    this.resultsCounted = true;
-    const start = performance.now(), dur = 1400;
-    const step = (t) => {
-      const p = Math.min(1, (t - start) / dur);
-      this.setState({ resultsProgress: 1 - Math.pow(1 - p, 3) });
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }
-
-  scrollToId(id) {
-    const el = document.getElementById(id);
-    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: this.prefersReducedMotion ? "auto" : "smooth" });
-  }
-
-  renderVals() {
-    const st = this.state;
-    const tab = st.tab;
-    const visible = SERVICES.filter((s) => tab === "All" || s.tags.indexOf(tab) !== -1).map((s, i) => ({
-      title: s.title, desc: s.desc, paths: s.paths,
-      href: "services.html#" + s.link,
-      enter: () => this.setState({ hovered: i }),
-      leave: () => this.setState({ hovered: -1 }),
-      border: st.hovered === i ? "rgba(11,92,248,.45)" : "rgba(11,34,80,.08)",
-      shadow: st.hovered === i ? "0 16px 40px rgba(11,92,248,.18)" : "0 2px 14px rgba(11,34,80,.05)",
-      lift: st.hovered === i ? "translateY(-4px)" : "none"
-    }));
-
-    const active = STEPS[st.step];
-    const t = TESTIMONIALS[st.testi];
-    const revealed = st.revealed;
-    const revealStyle = (id, hiddenTransform) => ({
-      opacity: revealed.has(id) ? 1 : 0,
-      transform: revealed.has(id) ? "translateY(0)" : (hiddenTransform || "translateY(28px)"),
-      transition: "opacity 760ms cubic-bezier(.16,1,.3,1), transform 760ms cubic-bezier(.16,1,.3,1)"
-    });
-
-    return {
-      navLinks: ["Home", "Platforms", "Results", "Services"],
-      activeNav: st.navActive,
-      scrolled: st.scrolled,
-      onNav: (i, l) => {
-        if (l === "Services") window.location.href = "services.html";
-        else if (l === "Platforms") this.scrollToId("platforms");
-        else if (l === "Results") this.scrollToId("results");
-        else window.scrollTo({ top: 0, behavior: this.prefersReducedMotion ? "auto" : "smooth" });
-      },
-      servicesWrapStyle: { maxWidth: 1200, margin: "0 auto", ...revealStyle("services") },
-      newYorkWrapStyle: { position: "relative", maxWidth: 1200, margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 56, alignItems: "center", ...revealStyle("new-york") },
-      whyWrapStyle: { maxWidth: 1200, margin: "0 auto", ...revealStyle("why-choose") },
-      resultsWrapStyle: { maxWidth: 1200, margin: "0 auto", ...revealStyle("results") },
-      processWrapStyle: { position: "relative", maxWidth: 1080, margin: "0 auto", ...revealStyle("how-we-work") },
-      testimonialsWrapStyle: { maxWidth: 960, margin: "0 auto", textAlign: "center", ...revealStyle("testimonials") },
-      goServices: () => this.scrollToId("services"),
-      openModal: () => this.setState({ modal: true, submitted: false }),
-      closeModal: () => this.setState({ modal: false }),
-      stop: (e) => e.stopPropagation(),
-      submit: () => this.setState({ submitted: true }),
-      modalOpen: st.modal,
-      submitted: st.submitted,
-      notSubmitted: !st.submitted,
-      fields: [{ placeholder: "Full name" }, { placeholder: "Work email" }, { placeholder: "Store URL or marketplace" }, { placeholder: "Monthly revenue (optional)" }],
-
-      ringRef: (el) => { this.ring = el; },
-      pauseOrbit: () => this.setState({ paused: true }),
-      resumeOrbit: () => this.setState({ paused: false }),
-      chipRef0: (el) => { this.chipEls[0] = el; },
-      chipRef1: (el) => { this.chipEls[1] = el; },
-      chipRef2: (el) => { this.chipEls[2] = el; },
-      chipRef3: (el) => { this.chipEls[3] = el; },
-      chipRef4: (el) => { this.chipEls[4] = el; },
-      hoverChip0: () => this.setState({ chip: 0 }),
-      hoverChip1: () => this.setState({ chip: 1 }),
-      hoverChip2: () => this.setState({ chip: 2 }),
-      hoverChip3: () => this.setState({ chip: 3 }),
-      hoverChip4: () => this.setState({ chip: 4 }),
-      activePlatformName: CHIPS[st.chip].name,
-      activePlatformNote: CHIPS[st.chip].note,
-
-      statsRef: (el) => { this.statsEl = el; },
-      stats: STATS.map((s) => ({ label: s.label, display: s.prefix + Math.round(s.target * st.progress) + s.suffix })),
-
-      tabs: TABS.map((label) => ({
-        label: label,
-        select: () => this.setState({ tab: label, hovered: -1 }),
-        bg: label === tab ? "var(--grad-brand)" : "#FFFFFF",
-        color: label === tab ? "#FFFFFF" : "var(--text-secondary-on-light)",
-        border: label === tab ? "transparent" : "rgba(11,34,80,.12)",
-        shadow: label === tab ? "0 8px 22px rgba(11,92,248,.28)" : "none"
-      })),
-      visibleServices: visible,
-
-      showNewYork: this.props.showNewYork !== false,
-      nyFacts: [
-        { value: "NYC", label: "US base — meet us in person" },
-        { value: "Global", label: "Team and clients worldwide" },
-        { value: "US Co.", label: "Contract with a US entity" }
-      ],
-
-      whyItems: WHY,
-      results: RESULTS.map((r) => {
-        const s = spark(r.seed);
-        const value = r.prefix + (r.target * st.resultsProgress).toFixed(r.decimals) + r.suffix;
-        return { value: value, label: r.label, gradId: "spark" + r.seed, fill: "url(#spark" + r.seed + ")", line: s.line, area: s.area };
-      }),
-
-      steps: STEPS.map((p, i) => ({
-        num: p.num, title: p.title, paths: p.paths,
-        select: () => this.setState({ step: i }),
-        dotBg: i === st.step ? "var(--grad-brand)" : "rgba(11,92,248,.06)",
-        dotBorder: i === st.step ? "transparent" : "rgba(11,92,248,.20)",
-        dotColor: i === st.step ? "#FFFFFF" : "var(--brand)",
-        dotShadow: i === st.step ? "0 10px 26px rgba(11,92,248,.35)" : "0 2px 10px rgba(11,34,80,.07)",
-        numColor: i === st.step ? "var(--brand)" : "rgba(11,34,80,.35)",
-        titleColor: i === st.step ? "var(--text-on-light)" : "var(--text-secondary-on-light)",
-        wrapClass: "ebb-step" + (i === st.step ? " is-active" : ""),
-        revealOpacity: revealed.has("how-we-work") ? 1 : 0,
-        revealTransform: revealed.has("how-we-work") ? "translateY(0)" : "translateY(20px)",
-        revealDelay: (i * 70) + "ms"
-      })),
-      processProgress: (st.step / (STEPS.length - 1)) * 88 + "%",
-      activeStepNum: active.num,
-      activeStepTitle: active.title,
-      activeStepDetail: active.detail,
-      activeStepChips: active.chips,
-      activeStepAnim: (st.step % 2 === 0 ? "ebbStepInA" : "ebbStepInB") + " 380ms cubic-bezier(.16,1,.3,1)",
-
-      activeQuote: t.quote,
-      activeAuthor: t.author,
-      activeRole: t.role,
-      activeInitials: t.author.replace(".", "").split(" ").map((w) => w[0]).join(""),
-      fiveStars: [1, 2, 3, 4, 5],
-      dots: TESTIMONIALS.map((_, i) => ({
-        select: () => this.setState({ testi: i }),
-        w: i === st.testi ? "28px" : "9px",
-        bg: i === st.testi ? "var(--brand)" : "rgba(11,34,80,.18)"
-      })),
-
-      assurances: ["No Long-Term Contract", "100% Confidential", "Results-Driven Approach"],
-
-      footerColumns: [
-        { title: "Company", links: ["About Us", "Case Studies", "Blog", "Careers"] },
-        { title: "Services", links: ["Amazon Management", "eBay Management", "Walmart Management", "Shopify Growth", "TikTok Shop Management"] },
-        { title: "Platforms", links: ["Amazon", "eBay", "Walmart", "TikTok Shop", "Shopify"] }
-      ],
-      noSocials: [],
-      footerContact: { email: "hello@ecombigbull.com", phone: "+1 (888) 123-4567", hours: "Mon–Fri: 9AM – 6PM EST", location: "New York, NY" }
-    };
-  }
-}
-</script>
+<section class="sec contact" id="contact">
+  <img class="bullmark" src="assets/bull-800.webp" alt="" width="800" height="570" loading="lazy">
+  <div class="wrap">
+    <div class="side">
+      <h2>Ready to Build, Manage &amp; Grow Your eCommerce Business?</h2>
+      <p class="lead">Tell us about your store. The more we know, the more useful our first answer will be.</p>
+      <div class="ways">
+        <a href="tel:+19292695144"><i class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></i><span><small>Call us</small>+1 (929) 269-5144</span></a>
+        <a href="https://wa.me/19292695144?text=Hi%20EcomBigBull%2C%20I'd%20like%20to%20talk%20about%20my%20store." target="_blank" rel="noopener"><i class="ic"><svg class="wag" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"/></svg></i><span><small>WhatsApp</small>+1 (929) 269-5144</span></a>
+        <a href="mailto:ecombigbull192@gmail.com"><i class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg></i><span><small>Email</small>ecombigbull192@gmail.com</span></a>
+      </div>
+      <ul class="sure"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No long-term contract</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>100% confidential</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Results-driven approach</li></ul>
+      <div class="acts"><button class="btn btn-w" type="button" data-book>Book a Call Instead</button></div>
+    </div>
+    <form class="card form" data-lead="contact" action="/api/lead" method="post">
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input name="company_fax" tabindex="-1" autocomplete="off"></label></div>
+        <fieldset><legend>About you</legend><div class="grid2">
+          <div class="f" data-need><label for="f1">Full name</label><input id="f1" name="name" type="text" autocomplete="name" required></div>
+          <div class="f" data-need><label for="f2">Email</label><input id="f2" name="email" type="email" autocomplete="email" placeholder="name@brand.com" required spellcheck="false"></div>
+          <div class="f"><label for="f3">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="f3" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000"></div>
+          <div class="f"><label for="f4">Where are you based? <span class="opt">(optional)</span></label><input id="f4" name="country" type="text" autocomplete="country-name" placeholder="City, country"></div>
+        </div></fieldset>
+        <fieldset><legend>About your business</legend><div class="grid2">
+          <div class="f"><label for="f5">Brand or company <span class="opt">(optional)</span></label><input id="f5" name="brand" type="text" autocomplete="organization"></div>
+          <div class="f"><label for="f6">Website or store link <span class="opt">(optional)</span></label><input id="f6" name="website" type="text" autocomplete="url" placeholder="yourbrand.com" inputmode="url" spellcheck="false"></div>
+          <div class="f"><label for="f7">What do you sell? <span class="opt">(optional)</span></label><input id="f7" name="category" type="text" autocomplete="off" placeholder="Perfume, tea, pet supplies…"></div>
+          <div class="f"><label for="f8">How many products? <span class="opt">(optional)</span></label><select id="f8" name="sku_count"><option value="">Choose one</option><option>1 to 5</option><option>6 to 20</option><option>21 to 100</option><option>More than 100</option><option>None yet</option></select></div>
+          <div class="f full" role="group" aria-labelledby="f9" data-need><span class="lab" id="f9">Where is the business today?</span><div class="picks"><label><input type="radio" name="stage" value="Just an idea"><span>Just an idea</span></label><label><input type="radio" name="stage" value="Ready to launch"><span>Ready to launch</span></label><label><input type="radio" name="stage" value="Selling already"><span>Selling already</span></label><label><input type="radio" name="stage" value="Scaling an established brand"><span>Scaling an established brand</span></label></div></div>
+          <div class="f full" role="group" aria-labelledby="f10"><span class="lab" id="f10">Where do you sell now? <span class="opt">(optional)</span></span><div class="picks"><label><input type="checkbox" name="selling_on" value="Amazon"><span>Amazon</span></label><label><input type="checkbox" name="selling_on" value="TikTok Shop"><span>TikTok Shop</span></label><label><input type="checkbox" name="selling_on" value="Shopify"><span>Shopify</span></label><label><input type="checkbox" name="selling_on" value="Walmart"><span>Walmart</span></label><label><input type="checkbox" name="selling_on" value="eBay"><span>eBay</span></label><label><input type="checkbox" name="selling_on" value="Retail stores"><span>Retail stores</span></label><label><input type="checkbox" name="selling_on" value="Nowhere yet"><span>Nowhere yet</span></label></div></div>
+          <div class="f"><label for="f11">Monthly revenue <span class="opt">(optional)</span></label><select id="f11" name="revenue"><option value="">Choose one</option><option>Not selling yet</option><option>Under $5,000</option><option>$5,000 to $25,000</option><option>$25,000 to $100,000</option><option>$100,000 to $500,000</option><option>Over $500,000</option></select></div>
+          <div class="f"><label for="f12">Monthly ad budget <span class="opt">(optional)</span></label><select id="f12" name="ad_budget"><option value="">Choose one</option><option>No budget yet</option><option>Under $1,000</option><option>$1,000 to $5,000</option><option>$5,000 to $20,000</option><option>Over $20,000</option></select></div>
+        </div></fieldset>
+        <fieldset><legend>What you need</legend><div class="grid2">
+          <div class="f full" role="group" aria-labelledby="f13" data-need><span class="lab" id="f13">What do you want help with?</span><div class="picks"><label><input type="checkbox" name="services" value="Brand launch"><span>Brand launch</span></label><label><input type="checkbox" name="services" value="Branding and packaging"><span>Branding and packaging</span></label><label><input type="checkbox" name="services" value="Listings and A+ Content"><span>Listings and A+ Content</span></label><label><input type="checkbox" name="services" value="Product photography"><span>Product photography</span></label><label><input type="checkbox" name="services" value="Store build"><span>Store build</span></label><label><input type="checkbox" name="services" value="Ads and PPC"><span>Ads and PPC</span></label><label><input type="checkbox" name="services" value="Social media creatives"><span>Social media creatives</span></label><label><input type="checkbox" name="services" value="Full account management"><span>Full account management</span></label><label><input type="checkbox" name="services" value="Account audit"><span>Account audit</span></label><label><input type="checkbox" name="services" value="Not sure yet"><span>Not sure yet</span></label></div></div>
+          <div class="f full" role="group" aria-labelledby="f14"><span class="lab" id="f14">Which platforms do you want to grow on? <span class="opt">(optional)</span></span><div class="picks"><label><input type="checkbox" name="platforms" value="Amazon"><span>Amazon</span></label><label><input type="checkbox" name="platforms" value="TikTok Shop"><span>TikTok Shop</span></label><label><input type="checkbox" name="platforms" value="Shopify"><span>Shopify</span></label><label><input type="checkbox" name="platforms" value="Walmart"><span>Walmart</span></label><label><input type="checkbox" name="platforms" value="eBay"><span>eBay</span></label></div></div>
+          <div class="f full" data-need><label for="f15">Tell us about the project and your goal</label><textarea id="f15" name="message" rows="4" maxlength="3000" placeholder="What are you trying to achieve in the next 6 to 12 months?" required></textarea></div>
+          <div class="f full"><label for="f16">What is holding you back right now? <span class="opt">(optional)</span></label><textarea id="f16" name="challenge" rows="4" maxlength="3000" placeholder="Rankings, ad costs, suspended listings, content…"></textarea></div>
+          <div class="f"><label for="f17">When do you want to start? <span class="opt">(optional)</span></label><select id="f17" name="timeline"><option value="">Choose one</option><option>Right away</option><option>Within a month</option><option>In 1 to 3 months</option><option>Just exploring</option></select></div>
+          <div class="f"><label for="f18">How did you hear about us? <span class="opt">(optional)</span></label><select id="f18" name="heard"><option value="">Choose one</option><option>Google</option><option>Instagram or TikTok</option><option>Referral</option><option>LinkedIn</option><option>Other</option></select></div>
+          <div class="f full" role="group" aria-labelledby="f19"><span class="lab" id="f19">How should we reply? <span class="opt">(optional)</span></span><div class="picks"><label><input type="radio" name="contact_method" value="Email"><span>Email</span></label><label><input type="radio" name="contact_method" value="Phone call"><span>Phone call</span></label><label><input type="radio" name="contact_method" value="WhatsApp"><span>WhatsApp</span></label></div></div>
+        </div></fieldset>
+        <div class="out"></div>
+        <div><button class="btn btn-p" type="submit">Send My Details</button><p class="fine" style="margin-top:14px">We answer within one business day. Your details stay with our team.</p></div>
+      </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><img src="assets/logo-nav.webp" alt="EcomBigBull" width="720" height="165" loading="lazy"><p class="intro">Your eCommerce growth partner. We help brands launch, scale and manage profitable stores.</p></div>
+      <div><h3>Company</h3><ul><li><a href="#results">Client results</a></li><li><a href="#why-choose">Why EcomBigBull</a></li><li><a href="#how-we-work">How we work</a></li><li><a href="#new-york">New York base</a></li></ul></div>
+      <div><h3>Services</h3><ul><li><a href="services.html#amazon">Amazon</a></li><li><a href="services.html#tiktok">TikTok Shop</a></li><li><a href="services.html#shopify">Shopify</a></li><li><a href="services.html#walmart">Walmart</a></li><li><a href="services.html#ebay">eBay</a></li><li><a href="services.html#private-label">Private label</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+19292695144">Call +1 (929) 269-5144</a></li><li><a href="https://wa.me/19292695144?text=Hi%20EcomBigBull%2C%20I'd%20like%20to%20talk%20about%20my%20store." target="_blank" rel="noopener">WhatsApp +1 (929) 269-5144</a></li><li><a href="mailto:ecombigbull192@gmail.com">ecombigbull192@gmail.com</a></li></ul><p style="margin-top:8px">New York, NY<br>Mon–Fri, 9 AM to 6 PM EST</p></div>
+    </div>
+    <p class="end">© 2026 EcomBigBull. All rights reserved.</p>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/19292695144?text=Hi%20EcomBigBull%2C%20I'd%20like%20to%20talk%20about%20my%20store." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg class="wag" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"/></svg></a>
+<div class="bar">
+  <a class="btn btn-g" href="tel:+19292695144" aria-label="Call us"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></a>
+  <a class="btn btn-wa" href="https://wa.me/19292695144?text=Hi%20EcomBigBull%2C%20I'd%20like%20to%20talk%20about%20my%20store." target="_blank" rel="noopener" aria-label="WhatsApp us"><svg class="wag" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm5.8 14.13c-.25.69-1.44 1.32-1.99 1.4-.53.08-1.19.11-1.92-.12-.44-.14-1.01-.33-1.74-.64-3.06-1.32-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.18 1.42z"/></svg></a>
+  <button class="btn btn-p" type="button" data-book>Book a Free Call</button>
+</div>
+<dialog class="book" aria-labelledby="bk-h">
+  <div class="bk-top">
+    <h2 id="bk-h">Book a Free Strategy Call</h2>
+    <p aria-live="polite">30 minutes, focused on your numbers.</p>
+    <button class="bk-x" type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg></button>
+    <div class="bk-bar" aria-hidden="true"><i></i></div>
+  </div>
+  <div class="bk-body">
+    <form data-lead="booking" action="/api/lead" method="post">
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input name="company_fax" tabindex="-1" autocomplete="off"></label></div>
+      <fieldset data-step="how to reach you"><legend class="sr">How to reach you</legend><div class="grid2">
+        <div class="f" data-need><label for="f20">Full name</label><input id="f20" name="name" type="text" autocomplete="name" required></div>
+        <div class="f" data-need><label for="f21">Email</label><input id="f21" name="email" type="email" autocomplete="email" placeholder="name@brand.com" required spellcheck="false"></div>
+        <div class="f" data-need><label for="f22">Phone or WhatsApp</label><input id="f22" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000" required></div>
+        <div class="f"><label for="f23">Brand or company <span class="opt">(optional)</span></label><input id="f23" name="brand" type="text" autocomplete="organization"></div>
+        <div class="f full" role="group" aria-labelledby="f24"><span class="lab" id="f24">Best way to confirm your call <span class="opt">(optional)</span></span><div class="picks"><label><input type="radio" name="contact_method" value="Email"><span>Email</span></label><label><input type="radio" name="contact_method" value="Phone call"><span>Phone call</span></label><label><input type="radio" name="contact_method" value="WhatsApp"><span>WhatsApp</span></label></div></div>
+      </div></fieldset>
+      <fieldset data-step="your business" hidden><legend class="sr">Your business</legend><div class="grid2">
+        <div class="f full" role="group" aria-labelledby="f25" data-need><span class="lab" id="f25">Where is the business today?</span><div class="picks"><label><input type="radio" name="stage" value="Just an idea"><span>Just an idea</span></label><label><input type="radio" name="stage" value="Ready to launch"><span>Ready to launch</span></label><label><input type="radio" name="stage" value="Selling already"><span>Selling already</span></label><label><input type="radio" name="stage" value="Scaling an established brand"><span>Scaling an established brand</span></label></div></div>
+        <div class="f full" role="group" aria-labelledby="f26"><span class="lab" id="f26">Which platforms are you interested in? <span class="opt">(optional)</span></span><div class="picks"><label><input type="checkbox" name="platforms" value="Amazon"><span>Amazon</span></label><label><input type="checkbox" name="platforms" value="TikTok Shop"><span>TikTok Shop</span></label><label><input type="checkbox" name="platforms" value="Shopify"><span>Shopify</span></label><label><input type="checkbox" name="platforms" value="Walmart"><span>Walmart</span></label><label><input type="checkbox" name="platforms" value="eBay"><span>eBay</span></label></div></div>
+        <div class="f"><label for="f27">Monthly revenue <span class="opt">(optional)</span></label><select id="f27" name="revenue"><option value="">Choose one</option><option>Not selling yet</option><option>Under $5,000</option><option>$5,000 to $25,000</option><option>$25,000 to $100,000</option><option>$100,000 to $500,000</option><option>Over $500,000</option></select></div>
+        <div class="f"><label for="f28">Website or store link <span class="opt">(optional)</span></label><input id="f28" name="website" type="text" autocomplete="url" placeholder="yourbrand.com" inputmode="url" spellcheck="false"></div>
+      </div></fieldset>
+      <fieldset data-step="your call" hidden><legend class="sr">Your call</legend><div class="grid2">
+        <div class="f full" role="group" aria-labelledby="f29" data-need><span class="lab" id="f29">What do you want help with?</span><div class="picks"><label><input type="checkbox" name="services" value="Brand launch"><span>Brand launch</span></label><label><input type="checkbox" name="services" value="Branding and packaging"><span>Branding and packaging</span></label><label><input type="checkbox" name="services" value="Listings and A+ Content"><span>Listings and A+ Content</span></label><label><input type="checkbox" name="services" value="Product photography"><span>Product photography</span></label><label><input type="checkbox" name="services" value="Store build"><span>Store build</span></label><label><input type="checkbox" name="services" value="Ads and PPC"><span>Ads and PPC</span></label><label><input type="checkbox" name="services" value="Social media creatives"><span>Social media creatives</span></label><label><input type="checkbox" name="services" value="Full account management"><span>Full account management</span></label><label><input type="checkbox" name="services" value="Account audit"><span>Account audit</span></label><label><input type="checkbox" name="services" value="Not sure yet"><span>Not sure yet</span></label></div></div>
+        <div class="f" data-need><label for="f30">Preferred day</label><input id="f30" name="date" type="date" autocomplete="off" required></div>
+        <div class="f" data-need><label for="f31">Preferred time (New York)</label><select id="f31" name="time" required><option value="">Choose one</option><option>Morning, 9 AM to 12 PM</option><option>Afternoon, 12 PM to 3 PM</option><option>Late afternoon, 3 PM to 6 PM</option><option>Any time</option></select></div>
+        <div class="f full"><label for="f32">What should we look at before the call? <span class="opt">(optional)</span></label><textarea id="f32" name="message" rows="4" maxlength="3000" placeholder="For example: sales are flat since March and ad costs keep rising."></textarea></div>
+      </div></fieldset>
+      <div class="out"></div>
+      <div class="bk-nav"><button class="btn btn-l" type="button" data-back hidden>Back</button><button class="btn btn-p" type="button" data-next>Continue</button><button class="btn btn-p" type="submit" hidden>Request My Call</button></div>
+    </form>
+  </div>
+</dialog>
+<script src="js/site.js?v=2" defer></script>
 </body>
 </html>

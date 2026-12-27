@@ -1,0 +1,12 @@
+{
+  "name": "ecombigbull-website",
+  "private": true,
+  "version": "2.0.0",
+  "description": "EcomBigBull marketing site: static pages plus one form endpoint",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^11.4.1"
+  }
+}
